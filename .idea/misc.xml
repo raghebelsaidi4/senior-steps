@@ -6,6 +6,8 @@
       <list>
         <option value="$PROJECT_DIR$/SeniorDAL/pom.xml" />
         <option value="$PROJECT_DIR$/senior-dal/pom.xml" />
+        <option value="$PROJECT_DIR$/senior-bll/pom.xml" />
+        <option value="$PROJECT_DIR$/senior-common/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">

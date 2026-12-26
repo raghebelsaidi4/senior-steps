@@ -9,7 +9,9 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="senior-common" />
         <module name="senior-dal" />
+        <module name="senior-bll" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>

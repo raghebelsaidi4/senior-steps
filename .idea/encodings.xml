@@ -3,6 +3,10 @@
   <component name="Encoding">
     <file url="file://$PROJECT_DIR$/SeniorDAL/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/SeniorDAL/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/senior-bll/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/senior-bll/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/senior-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/senior-common/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/senior-dal/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/senior-dal/src/main/resources" charset="UTF-8" />
   </component>
