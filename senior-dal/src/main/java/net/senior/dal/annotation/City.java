@@ -1,0 +1,71 @@
+package net.senior.dal.annotation;
+
+
+import jakarta.persistence.*;
+import java.util.HashSet;
+import java.util.Set;
+
+@Entity
+@Table(name = "city", uniqueConstraints = {@UniqueConstraint(columnNames = "name_ar"), @UniqueConstraint(columnNames = "name_en")})
+public class City {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "id")
+    private Integer id;
+
+    @Column(name = "name_ar", nullable = true, length = 255)
+    private String nameAr;
+
+    @Column(name = "name_en", nullable = true, length = 255)
+    private String nameEn;
+
+    @OneToMany(mappedBy = "city", fetch = FetchType.LAZY)
+    private Set<Area> areas = new HashSet<>();
+
+    @OneToMany(mappedBy = "city", fetch = FetchType.LAZY)
+    private Set<ConsumerAddress> consumerAddresses = new HashSet<>();
+
+    public City() {
+    }
+
+    public Integer getId() {
+        return id;
+    }
+
+    public void setId(Integer id) {
+        this.id = id;
+    }
+
+    public String getNameAr() {
+        return nameAr;
+    }
+
+    public void setNameAr(String nameAr) {
+        this.nameAr = nameAr;
+    }
+
+    public String getNameEn() {
+        return nameEn;
+    }
+
+    public void setNameEn(String nameEn) {
+        this.nameEn = nameEn;
+    }
+
+    public Set<Area> getAreas() {
+        return areas;
+    }
+
+    public void setAreas(Set<Area> areas) {
+        this.areas = areas;
+    }
+
+    public Set<ConsumerAddress> getConsumerAddresses() {
+        return consumerAddresses;
+    }
+
+    public void setConsumerAddresses(Set<ConsumerAddress> consumerAddresses) {
+        this.consumerAddresses = consumerAddresses;
+    }
+}

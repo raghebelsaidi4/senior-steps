@@ -1,0 +1,93 @@
+package net.senior.dal.annotation;
+
+import jakarta.persistence.*;
+import java.util.HashSet;
+import java.util.Set;
+
+@Entity
+@Table(name = "area")
+public class Area {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "id")
+    private Integer id;
+
+    @Column(name = "name_ar", nullable = true, length = 255)
+    private String nameAr;
+
+    @Column(name = "name_en", nullable = true, length = 255)
+    private String nameEn;
+
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "city_id", nullable = true)
+    private City city;
+
+    @OneToMany(mappedBy = "area", fetch = FetchType.LAZY)
+    private Set<Branch> branches = new HashSet<>();
+
+    @OneToMany(mappedBy = "area", fetch = FetchType.LAZY)
+    private Set<DeliveryArea> deliveryAreas = new HashSet<>();
+
+    @OneToMany(mappedBy = "area", fetch = FetchType.LAZY)
+    private Set<Order> orders = new HashSet<>();
+
+    public Area() {
+    }
+
+    public Integer getId() {
+        return id;
+    }
+
+    public void setId(Integer id) {
+        this.id = id;
+    }
+
+    public String getNameAr() {
+        return nameAr;
+    }
+
+    public void setNameAr(String nameAr) {
+        this.nameAr = nameAr;
+    }
+
+    public String getNameEn() {
+        return nameEn;
+    }
+
+    public void setNameEn(String nameEn) {
+        this.nameEn = nameEn;
+    }
+
+    public City getCity() {
+        return city;
+    }
+
+    public void setCity(City city) {
+        this.city = city;
+    }
+
+    public Set<Branch> getBranches() {
+        return branches;
+    }
+
+    public void setBranches(Set<Branch> branches) {
+        this.branches = branches;
+    }
+
+    public Set<DeliveryArea> getDeliveryAreas() {
+        return deliveryAreas;
+    }
+
+    public void setDeliveryAreas(Set<DeliveryArea> deliveryAreas) {
+        this.deliveryAreas = deliveryAreas;
+    }
+
+    public Set<Order> getOrders() {
+        return orders;
+    }
+
+    public void setOrders(Set<Order> orders) {
+        this.orders = orders;
+    }
+}

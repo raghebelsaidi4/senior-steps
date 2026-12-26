@@ -4,22 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/AdminUser.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/AdminUser.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Area.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Area.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Branch.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Branch.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Category.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Category.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/City.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/City.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Consumer.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Consumer.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/ConsumerAddress.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/ConsumerAddress.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/DeliveryArea.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/DeliveryArea.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Order.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Order.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/OrderItem.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/OrderItem.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Product.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Product.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Provider.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Provider.hbm.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/ProviderUser.hbm.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/ProviderUser.hbm.xml" afterDir="false" />
-    </list>
+    <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
