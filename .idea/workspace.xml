@@ -5,16 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/AbstractEntityRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/AdminUserRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/AreaRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/BranchRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/CityRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/CommonRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/util/HibernateConnectionManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/util/HibernateConnectionManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/CategoryRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/ConsumerAddressRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/ConsumerRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/DeliveryAreaRepository.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
