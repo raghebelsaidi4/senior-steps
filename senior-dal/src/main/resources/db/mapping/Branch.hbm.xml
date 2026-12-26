@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "https://hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.seniorapp.entity.Branch" table="branch" lazy="true">
+        <id name="id" column="id" type="integer">
+            <generator class="native"/>
+        </id>
+        <property name="nameAr" type="string" length="255" not-null="true"/>
+        <property name="nameEn" type="string" length="255" not-null="true"/>
+        <property name="phone" type="string" length="45" not-null="false"/>
+        <property name="lat" type="big_decimal" not-null="false"/>
+        <property name="lng" type="big_decimal" not-null="false"/>
+        <property name="openAt" type="time" not-null="true"/>
+        <property name="closeAt" type="time" not-null="true"/>
+        <many-to-one name="area" class="com.seniorapp.entity.Area" column="area_id" not-null="true" lazy="proxy"/>
+        <many-to-one name="provider" class="com.seniorapp.entity.Provider" column="provider_id" not-null="true" lazy="proxy"/>
+        <set name="deliveryAreas" inverse="true" lazy="true">
+            <key column="branch_id"/>
+            <one-to-many class="com.seniorapp.entity.DeliveryArea"/>
+        </set>
+        <set name="providerUsers" inverse="true" lazy="true">
+            <key column="branch_id"/>
+            <one-to-many class="com.seniorapp.entity.ProviderUser"/>
+        </set>
+        <set name="orders" inverse="true" lazy="true">
+            <key column="branch_id"/>
+            <one-to-many class="com.seniorapp.entity.Order"/>
+        </set>
+    </class>
+</hibernate-mapping>

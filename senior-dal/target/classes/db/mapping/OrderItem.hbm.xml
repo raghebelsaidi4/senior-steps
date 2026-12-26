@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "https://hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.seniorapp.entity.OrderItem" table="order_item" lazy="true">
+        <id name="id" column="id" type="integer">
+            <generator class="native"/>
+        </id>
+        <property name="quantity" type="integer" not-null="true"/>
+        <property name="price" type="float" not-null="true"/>
+        <many-to-one name="product" class="com.seniorapp.entity.Product" column="product_id" not-null="true" lazy="proxy"/>
+        <many-to-one name="order" class="com.seniorapp.entity.OrderEntity" column="order_id" not-null="true" lazy="proxy"/>
+    </class>
+</hibernate-mapping>

@@ -32,7 +32,19 @@
         <property name="hibernate.hbm2ddl.auto">update</property>
 
         <!-- Entity Mapping -->
-        <!-- <mapping class="com.example.entity.Student"/> -->
+        <mapping package="src/main/resources/db/mapping/AdminUser.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/Area.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/Branch.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/Category.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/City.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/Consumer.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/ConsumerAddress.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/DeliveryArea.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/Order.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/OrderItem.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/Product.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/Provider.hbm.xml"/>
+        <mapping package="src/main/resources/db/mapping/ProviderUser.hbm.xml"/>
 
     </session-factory>
 </hibernate-configuration>

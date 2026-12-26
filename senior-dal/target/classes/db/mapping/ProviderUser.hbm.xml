@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "https://hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.seniorapp.entity.ProviderUser" table="provider_user" lazy="true">
+        <id name="id" column="id" type="integer">
+            <generator class="native"/>
+        </id>
+        <property name="username" type="string" length="100" not-null="true"/>
+        <property name="password" type="string" length="255" not-null="true"/>
+        <property name="active" type="boolean" not-null="false"/>
+        <many-to-one name="provider" class="com.seniorapp.entity.Provider" column="provider_id" not-null="true" lazy="proxy"/>
+        <many-to-one name="branch" class="com.seniorapp.entity.Branch" column="branch_id" not-null="false" lazy="proxy"/>
+    </class>
+</hibernate-mapping>

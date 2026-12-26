@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "https://hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="com.seniorapp.entity.DeliveryArea" table="delivery_area" lazy="true">
+        <id name="id" column="id" type="integer">
+            <generator class="native"/>
+        </id>
+        <property name="deliveryFees" type="float" not-null="true"/>
+        <property name="deliverInMinutes" type="integer" not-null="true"/>
+        <many-to-one name="branch" class="com.seniorapp.entity.Branch" column="branch_id" not-null="true" lazy="proxy"/>
+        <many-to-one name="area" class="com.seniorapp.entity.Area" column="area_id" not-null="true" lazy="proxy"/>
+    </class>
+</hibernate-mapping>

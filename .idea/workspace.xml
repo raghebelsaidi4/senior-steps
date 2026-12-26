@@ -5,11 +5,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/senior-dal/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/App.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/util/HibernateConnectionManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/hibernate.cfg.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-dal/src/test/java/net/senior/dal/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/AdminUser.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Area.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Branch.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Category.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/City.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Consumer.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/ConsumerAddress.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/DeliveryArea.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Order.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/OrderItem.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Product.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/Provider.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/db/mapping/ProviderUser.hbm.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/hibernate.cfg.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/hibernate.cfg.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,22 +56,47 @@
   "associatedIndex": 2
 }]]></component>
   <component name="ProjectId" id="3O1Bmqdd7NkIneR2UCunpX8QL0K" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.App.executor": "Debug",
     "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/raytheon/Desktop/senior-steps"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration name="App" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="net.senior.dal.App" />
+      <module name="senior-dal" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="net.senior.dal.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.App" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
