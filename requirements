@@ -1,0 +1,37 @@
+## Consumer App (mobile)
+## Provider App (mobile / web / desktop)
+## Admin / coordinator (web)
+
+## Service : Food ordering, Pharmacy ordering / Supermarket ordering
+
+** Rules
+1 - providers are in fixed locations
+2 - provider may have more than one branch
+3 - provider sold items 2 levels of categories
+4 - each provider branch delivers to specific areas
+5 - each provider branch has one phone number, and each provider has one hot line working 24/7
+6 - each provider branch has different work hours, but all branches work daily
+
+## Consumer App Features
+1 - Register (name, phone, email, password)
+2 - Login (email or phone, password)
+3 - Show providers list by area
+4 - Show provider menu
+5 - Create order from specific provider
+        * define items and quantities
+        * view price, total price, delivery fees
+        * expected time arrival (ETA)
+        * delivery address
+6 - Track your order status
+
+## Provider App Features
+1 - Login
+2 - Show new orders
+3 - View specific order details
+4 - Change order status (accepted, in progress, shipped, delivered, cancelled)
+
+
+## Admin App Features
+1 - Create Provider
+2 - Create branches
+3 - Create Provider users
