@@ -4,7 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="" />
+    <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Area.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Area.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/City.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/City.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/util/HibernateConnectionManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/util/HibernateConnectionManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/hibernate.cfg.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/hibernate.cfg.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/hibernate.cfg.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/hibernate.cfg.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/App.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/App.class" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />

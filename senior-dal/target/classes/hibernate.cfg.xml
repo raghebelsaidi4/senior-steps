@@ -31,20 +31,37 @@
         <!-- Schema Generation -->
         <property name="hibernate.hbm2ddl.auto">update</property>
 
-        <!-- Entity Mapping -->
-        <mapping package="src/main/resources/db/mapping/AdminUser.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/Area.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/Branch.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/Category.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/City.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/Consumer.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/ConsumerAddress.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/DeliveryArea.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/Order.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/OrderItem.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/Product.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/Provider.hbm.xml"/>
-        <mapping package="src/main/resources/db/mapping/ProviderUser.hbm.xml"/>
+        <property name="hibernate.current_session_context_class">thread</property>
+
+<!--        &lt;!&ndash; Entity Mapping with XML &ndash;&gt;-->
+<!--        <mapping package="net.senior.dal.annotationAdminUser.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationArea.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationBranch.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationCategory.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationCity.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationConsumer.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationConsumerAddress.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationDeliveryArea.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationOrder.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationOrderItem.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationProduct.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationProvider.hbm.xml"/>-->
+<!--        <mapping package="net.senior.dal.annotationProviderUser.hbm.xml"/>-->
+
+        <!-- Entity Mapping with Annotations -->
+        <mapping class="net.senior.dal.annotation.AdminUser"/>
+        <mapping class="net.senior.dal.annotation.Area"/>
+        <mapping class="net.senior.dal.annotation.Branch"/>
+        <mapping class="net.senior.dal.annotation.Category"/>
+        <mapping class="net.senior.dal.annotation.City"/>
+        <mapping class="net.senior.dal.annotation.Consumer"/>
+        <mapping class="net.senior.dal.annotation.ConsumerAddress"/>
+        <mapping class="net.senior.dal.annotation.DeliveryArea"/>
+        <mapping class="net.senior.dal.annotation.Order"/>
+        <mapping class="net.senior.dal.annotation.OrderItem"/>
+        <mapping class="net.senior.dal.annotation.Product"/>
+        <mapping class="net.senior.dal.annotation.Provider"/>
+        <mapping class="net.senior.dal.annotation.ProviderUser"/>
 
     </session-factory>
 </hibernate-configuration>

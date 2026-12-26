@@ -1,7 +1,9 @@
 package net.senior.dal.util;
 
+import org.hibernate.Session;
 import org.hibernate.SessionBuilder;
 import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
 import org.hibernate.boot.Metadata;
 import org.hibernate.boot.MetadataSources;
 import org.hibernate.boot.registry.StandardServiceRegistry;
@@ -39,4 +41,33 @@ public class HibernateConnectionManager {
             System.out.println(e.getMessage());
         }
     }
+
+    public static Session getCurrentSession() {
+        return getSessionFactory().getCurrentSession();
+    }
+
+    public static Session openSession() {
+        return getSessionFactory().openSession();
+    }
+
+    public static void closeSession() {
+        getSessionFactory().getCurrentSession().close();
+    }
+
+    public static void beginTransaction() {
+        getCurrentSession().beginTransaction();
+    }
+
+    public static void commitTransaction() {
+        getCurrentSession().getTransaction().commit();
+    }
+
+    public static void rollbackTransaction() {
+        getCurrentSession().getTransaction().rollback();
+    }
+
+    public static boolean isActiveTransaction() {
+        return getCurrentSession().getTransaction().isActive();
+    }
 }
+

@@ -2,11 +2,14 @@ package net.senior.dal.annotation;
 
 
 import jakarta.persistence.*;
+
 import java.util.HashSet;
 import java.util.Set;
 
 @Entity
-@Table(name = "city", uniqueConstraints = {@UniqueConstraint(columnNames = "name_ar"), @UniqueConstraint(columnNames = "name_en")})
+@Table(name = "city",
+        uniqueConstraints = {@UniqueConstraint(columnNames = "name_ar"),
+                @UniqueConstraint(columnNames = "name_en")})
 public class City {
 
     @Id
@@ -20,13 +23,17 @@ public class City {
     @Column(name = "name_en", nullable = true, length = 255)
     private String nameEn;
 
-    @OneToMany(mappedBy = "city", fetch = FetchType.LAZY)
+    @OneToMany(mappedBy = "city", fetch = FetchType.LAZY, cascade = CascadeType.PERSIST)
     private Set<Area> areas = new HashSet<>();
 
     @OneToMany(mappedBy = "city", fetch = FetchType.LAZY)
     private Set<ConsumerAddress> consumerAddresses = new HashSet<>();
 
     public City() {
+    }
+    public City(String nameAr, String nameEn) {
+        this.nameAr = nameAr;
+        this.nameEn = nameEn;
     }
 
     public Integer getId() {

@@ -34,6 +34,11 @@ public class Area {
 
     public Area() {
     }
+    public Area(City city, String nameAr, String nameEn) {
+        this.city = city;
+        this.nameAr = nameAr;
+        this.nameEn = nameEn;
+    }
 
     public Integer getId() {
         return id;
