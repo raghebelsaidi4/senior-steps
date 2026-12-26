@@ -3,7 +3,7 @@
         "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
         "https://hibernate.org/dtd/hibernate-mapping-3.0.dtd">
 <hibernate-mapping>
-    <class name="com.seniorapp.entity.ConsumerAddress" table="consumer_address" lazy="true">
+    <class name="net.senior.dal.entity.ConsumerAddress" table="consumer_address" lazy="true">
         <id name="id" column="id" type="integer">
             <generator class="native"/>
         </id>
@@ -16,11 +16,11 @@
         <property name="lng" type="big_decimal" not-null="false"/>
         <property name="active" type="boolean" not-null="true"/>
         <property name="label" type="string" length="45" not-null="false"/>
-        <many-to-one name="city" class="com.seniorapp.entity.City" column="city_id" not-null="true" lazy="proxy"/>
-        <many-to-one name="consumer" class="com.seniorapp.entity.Consumer" column="consumer_id" not-null="true" lazy="proxy"/>
+        <many-to-one name="city" class="net.senior.dal.entity.City" column="city_id" not-null="true" lazy="proxy"/>
+        <many-to-one name="consumer" class="net.senior.dal.entity.Consumer" column="consumer_id" not-null="true" lazy="proxy"/>
         <set name="orders" inverse="true" lazy="true">
             <key column="consumer_address_id"/>
-            <one-to-many class="com.seniorapp.entity.Order"/>
+            <one-to-many class="net.senior.dal.entity.Order"/>
         </set>
     </class>
 </hibernate-mapping>

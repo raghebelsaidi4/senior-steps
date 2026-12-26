@@ -3,20 +3,20 @@
         "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
         "https://hibernate.org/dtd/hibernate-mapping-3.0.dtd">
 <hibernate-mapping>
-    <class name="com.seniorapp.entity.Order" table="`order`" lazy="true">
+    <class name="net.senior.dal.entity.Order" table="`order`" lazy="true">
         <id name="id" column="id" type="integer">
             <generator class="native"/>
         </id>
         <property name="orderAt" type="timestamp" not-null="true"/>
         <property name="deliveryFees" type="float" not-null="true"/>
         <property name="status" type="string" length="45" not-null="true"/>
-        <many-to-one name="consumer" class="com.seniorapp.entity.Consumer" column="consumer_id" not-null="true" lazy="proxy"/>
-        <many-to-one name="branch" class="com.seniorapp.entity.Branch" column="branch_id" not-null="true" lazy="proxy"/>
-        <many-to-one name="area" class="com.seniorapp.entity.Area" column="area_id" not-null="true" lazy="proxy"/>
-        <many-to-one name="consumerAddress" class="com.seniorapp.entity.ConsumerAddress" column="consumer_address_id" not-null="false" lazy="proxy"/>
+        <many-to-one name="consumer" class="net.senior.dal.entity.Consumer" column="consumer_id" not-null="true" lazy="proxy"/>
+        <many-to-one name="branch" class="net.senior.dal.entity.Branch" column="branch_id" not-null="true" lazy="proxy"/>
+        <many-to-one name="area" class="net.senior.dal.entity.Area" column="area_id" not-null="true" lazy="proxy"/>
+        <many-to-one name="consumerAddress" class="net.senior.dal.entity.ConsumerAddress" column="consumer_address_id" not-null="false" lazy="proxy"/>
         <set name="items" inverse="true" lazy="true">
             <key column="order_id"/>
-            <one-to-many class="com.seniorapp.entity.OrderItem"/>
+            <one-to-many class="net.senior.dal.entity.OrderItem"/>
         </set>
     </class>
 </hibernate-mapping>

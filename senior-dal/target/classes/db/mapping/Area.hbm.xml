@@ -3,24 +3,24 @@
         "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
         "https://hibernate.org/dtd/hibernate-mapping-3.0.dtd">
 <hibernate-mapping>
-    <class name="com.seniorapp.entity.Area" table="area" lazy="true">
+    <class name="net.senior.dal.entity.Area" table="area" lazy="true">
         <id name="id" column="id" type="integer">
             <generator class="native"/>
         </id>
         <property name="nameAr" type="string" length="255" not-null="true"/>
         <property name="nameEn" type="string" length="255" not-null="true"/>
-        <many-to-one name="city" class="com.seniorapp.entity.City" column="city_id" not-null="true" lazy="proxy"/>
+        <many-to-one name="city" class="net.senior.dal.entity.City" column="city_id" not-null="true" lazy="proxy"/>
         <set name="branches" inverse="true" lazy="true">
             <key column="area_id"/>
-            <one-to-many class="com.seniorapp.entity.Branch"/>
+            <one-to-many class="net.senior.dal.entity.Branch"/>
         </set>
         <set name="deliveryAreas" inverse="true" lazy="true">
             <key column="area_id"/>
-            <one-to-many class="com.seniorapp.entity.DeliveryArea"/>
+            <one-to-many class="net.senior.dal.entity.DeliveryArea"/>
         </set>
         <set name="orders" inverse="true" lazy="true">
             <key column="area_id"/>
-            <one-to-many class="com.seniorapp.entity.OrderEntity"/>
+            <one-to-many class="net.senior.dal.entity.Order"/>
         </set>
     </class>
 </hibernate-mapping>

@@ -3,7 +3,7 @@
         "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
         "https://hibernate.org/dtd/hibernate-mapping-3.0.dtd">
 <hibernate-mapping>
-    <class name="com.seniorapp.entity.Category" table="category" lazy="true">
+    <class name="net.senior.dal.entity.Category" table="category" lazy="true">
         <id name="id" column="id" type="integer">
             <generator class="native"/>
         </id>
@@ -11,10 +11,10 @@
         <property name="nameEn" type="string" length="255" not-null="true"/>
         <property name="descriptionAr" type="text" column="descriptionAr" not-null="false"/>
         <property name="descriptionEn" type="text" column="descriptionEn" not-null="false"/>
-        <many-to-one name="provider" class="com.seniorapp.entity.Provider" column="provider_id" not-null="true" lazy="proxy"/>
+        <many-to-one name="provider" class="net.senior.dal.entity.Provider" column="provider_id" not-null="true" lazy="proxy"/>
         <set name="products" inverse="true" lazy="true">
             <key column="category_id"/>
-            <one-to-many class="com.seniorapp.entity.Product"/>
+            <one-to-many class="net.senior.dal.entity.Product"/>
         </set>
     </class>
 </hibernate-mapping>

@@ -3,7 +3,7 @@
         "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
         "https://hibernate.org/dtd/hibernate-mapping-3.0.dtd">
 <hibernate-mapping>
-    <class name="com.seniorapp.entity.Consumer" table="consumer" lazy="true">
+    <class name="net.senior.dal.entity.Consumer" table="consumer" lazy="true">
         <id name="id" column="id" type="integer">
             <generator class="native"/>
         </id>
@@ -14,11 +14,11 @@
         <property name="gender" type="string" length="45" not-null="false"/>
         <set name="addresses" inverse="true" lazy="true">
             <key column="consumer_id"/>
-            <one-to-many class="com.seniorapp.entity.ConsumerAddress"/>
+            <one-to-many class="net.senior.dal.entity.ConsumerAddress"/>
         </set>
         <set name="orders" inverse="true" lazy="true">
             <key column="consumer_id"/>
-            <one-to-many class="com.seniorapp.entity.OrderEntity"/>
+            <one-to-many class="net.senior.dal.entity.Order"/>
         </set>
     </class>
 </hibernate-mapping>
