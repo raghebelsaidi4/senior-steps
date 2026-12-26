@@ -5,14 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/AbstractEntityRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/AdminUserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/AreaRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/BranchRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/CityRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/CommonRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/App.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Area.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Area.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/City.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/City.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/util/HibernateConnectionManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/util/HibernateConnectionManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/resources/hibernate.cfg.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/resources/hibernate.cfg.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/hibernate.cfg.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/hibernate.cfg.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/App.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/App.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,6 +24,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -41,6 +44,9 @@
     "accountId": "b452b974-ae23-4a16-ad12-6715ef21ccb1"
   }
 }]]></component>
+  <component name="MavenRunner">
+    <option name="jreName" value="21" />
+  </component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
@@ -67,7 +73,11 @@
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/raytheon/Desktop/senior-steps"
+    "last_opened_file_path": "C:/Users/raytheon/Desktop/senior-steps",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.5",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.runner"
   }
 }]]></component>
   <component name="RunManager">

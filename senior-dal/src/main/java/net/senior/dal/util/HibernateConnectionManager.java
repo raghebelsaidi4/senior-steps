@@ -14,6 +14,11 @@ public class HibernateConnectionManager {
 
     private static SessionFactory sessionFactory;
 
+    // use singleton pattern
+    private HibernateConnectionManager() {
+
+    }
+
     public static SessionFactory getSessionFactory() {
         if (sessionFactory == null) {
             buildSessionFactory();
