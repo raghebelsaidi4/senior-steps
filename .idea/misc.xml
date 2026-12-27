@@ -13,6 +13,7 @@
         <option value="$PROJECT_DIR$/senior-spring-dal/pom.xml" />
         <option value="$PROJECT_DIR$/senior-spring-bl/pom.xml" />
         <option value="$PROJECT_DIR$/senior-spring-mvc/pom.xml" />
+        <option value="$PROJECT_DIR$/senior-spring-restful/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">

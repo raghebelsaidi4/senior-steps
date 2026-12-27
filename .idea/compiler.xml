@@ -15,6 +15,7 @@
         <module name="senior-bll" />
         <module name="senior-spring-bl" />
         <module name="senior-common" />
+        <module name="senior-spring-restful" />
         <module name="senior-web-app" />
         <module name="senior-spring-dal" />
       </profile>
@@ -22,5 +23,10 @@
     <bytecodeTargetLevel>
       <module name="SeniorDAL" target="1.8" />
     </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="senior-spring-restful" options="-parameters" />
+    </option>
   </component>
 </project>
