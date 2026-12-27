@@ -5,25 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/address/AddressManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/address/AddressManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/consumer/ConsumerManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/consumer/ConsumerManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/delivery/DeliveryManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/delivery/DeliveryManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/order/OrderManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/transformer/AddressTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/transformer/ConsumerTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/transformer/DeliveryAreaTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/transformer/OrderItemTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/transformer/OrderTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/AddressBean.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/ConsumerBean.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/DeliveryAreaBean.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/OrderBean.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/OrderItemBean.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/ConsumerAddress.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/ConsumerAddress.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/App.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,8 +16,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Exception" />
-        <option value="Class" />
         <option value="Interface" />
+        <option value="Class" />
       </list>
     </option>
   </component>
