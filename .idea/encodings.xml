@@ -9,5 +9,7 @@
     <file url="file://$PROJECT_DIR$/senior-common/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/senior-dal/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/senior-dal/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/senior-web-app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/senior-web-app/src/main/resources" charset="UTF-8" />
   </component>
 </project>

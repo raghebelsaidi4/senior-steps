@@ -1,7 +1,9 @@
+
 package net.senior.common.bean;
 
 public class CityBean {
 
+    private Integer id;
     private String nameAr;
     private String nameEn;
     private String name;
@@ -9,10 +11,19 @@ public class CityBean {
     public CityBean() {
     }
 
-    public CityBean(String nameAr, String nameEn, String name) {
+    public CityBean(Integer id, String nameAr, String nameEn, String name) {
+        this.id = id;
         this.nameAr = nameAr;
         this.nameEn = nameEn;
         this.name = name;
+    }
+
+    public Integer getId() {
+        return id;
+    }
+
+    public void setId(Integer id) {
+        this.id = id;
     }
 
     public String getNameAr() {

@@ -1,7 +1,6 @@
 package net.senior.dal.util;
 
 import org.hibernate.Session;
-import org.hibernate.SessionBuilder;
 import org.hibernate.SessionFactory;
 import org.hibernate.Transaction;
 import org.hibernate.boot.Metadata;
@@ -9,26 +8,37 @@ import org.hibernate.boot.MetadataSources;
 import org.hibernate.boot.registry.StandardServiceRegistry;
 import org.hibernate.boot.registry.StandardServiceRegistryBuilder;
 
+import java.util.function.Function;
 
 public class HibernateConnectionManager {
 
-    private static SessionFactory sessionFactory;
+    private static volatile SessionFactory sessionFactory;
 
-    // use singleton pattern
     private HibernateConnectionManager() {
-
     }
 
+    // Singleton SessionFactory
     public static SessionFactory getSessionFactory() {
+
         if (sessionFactory == null) {
-            buildSessionFactory();
+
+            synchronized (HibernateConnectionManager.class) {
+
+                if (sessionFactory == null) {
+                    buildSessionFactory();
+                }
+            }
         }
+
         return sessionFactory;
     }
 
     private static void buildSessionFactory() {
+
         StandardServiceRegistry registry = null;
+
         try {
+
             registry = new StandardServiceRegistryBuilder()
                     .configure("hibernate.cfg.xml")
                     .build();
@@ -38,41 +48,86 @@ public class HibernateConnectionManager {
             Metadata metadata = sources.getMetadataBuilder()
                     .build();
 
-            sessionFactory = metadata.getSessionFactoryBuilder().build();
+            sessionFactory = metadata.getSessionFactoryBuilder()
+                    .build();
+
         } catch (Exception e) {
+
             if (registry != null) {
                 StandardServiceRegistryBuilder.destroy(registry);
             }
-            System.out.println(e.getMessage());
+
+            throw new ExceptionInInitializerError(e);
         }
     }
 
+    // Get current thread-bound session
     public static Session getCurrentSession() {
         return getSessionFactory().getCurrentSession();
     }
 
+    // Open independent session
     public static Session openSession() {
         return getSessionFactory().openSession();
     }
 
-    public static void closeSession() {
-        getSessionFactory().getCurrentSession().close();
-    }
-
+    // Begin transaction
     public static void beginTransaction() {
-        getCurrentSession().beginTransaction();
+
+        getCurrentSession()
+                .beginTransaction();
     }
 
+    // Commit transaction
     public static void commitTransaction() {
-        getCurrentSession().getTransaction().commit();
+
+        getCurrentSession()
+                .getTransaction()
+                .commit();
     }
 
+    // Rollback transaction
     public static void rollbackTransaction() {
-        getCurrentSession().getTransaction().rollback();
+
+        Transaction transaction = getCurrentSession()
+                .getTransaction();
+
+        if (transaction.isActive()) {
+            transaction.rollback();
+        }
     }
 
+    // Check transaction status
     public static boolean isActiveTransaction() {
-        return getCurrentSession().getTransaction().isActive();
+
+        Session session = getCurrentSession();
+
+        return session.getTransaction().isActive();
+    }
+
+    // Execute operation inside transaction
+    public static <T> T executeInTransaction(
+            Function<Session, T> operation) {
+
+        Session session = getCurrentSession();
+
+        Transaction transaction = session.beginTransaction();
+
+        try {
+
+            T result = operation.apply(session);
+
+            transaction.commit();
+
+            return result;
+
+        } catch (RuntimeException | Error e) {
+
+            if (transaction.isActive()) {
+                transaction.rollback();
+            }
+
+            throw e;
+        }
     }
 }
-

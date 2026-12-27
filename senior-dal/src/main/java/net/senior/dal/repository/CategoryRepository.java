@@ -267,4 +267,21 @@ public class CategoryRepository extends AbstractEntityRepository<Category> {
 
         return session.createQuery(criteria).getSingleResult();
     }
+
+    public Category findByIdAndProviderId(
+            Integer categoryId,
+            Integer providerId
+    ) {
+        Session session = getCurrentSession();
+
+        return session.createQuery("""
+                        SELECT c
+                        FROM Category c
+                        WHERE c.id = :categoryId
+                          AND c.provider.id = :providerId
+                        """, Category.class)
+                .setParameter("categoryId", categoryId)
+                .setParameter("providerId", providerId)
+                .uniqueResult();
+    }
 }

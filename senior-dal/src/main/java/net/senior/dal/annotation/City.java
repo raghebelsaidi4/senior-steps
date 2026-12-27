@@ -7,9 +7,19 @@ import java.util.HashSet;
 import java.util.Set;
 
 @Entity
-@Table(name = "city",
-        uniqueConstraints = {@UniqueConstraint(columnNames = "name_ar"),
-                @UniqueConstraint(columnNames = "name_en")})
+@Table(
+        name = "city",
+        uniqueConstraints = {
+                @UniqueConstraint(
+                        name = "uk_city_name_ar",
+                        columnNames = "name_ar"
+                ),
+                @UniqueConstraint(
+                        name = "uk_city_name_en",
+                        columnNames = "name_en"
+                )
+        }
+)
 public class City {
 
     @Id
@@ -17,10 +27,10 @@ public class City {
     @Column(name = "id")
     private Integer id;
 
-    @Column(name = "name_ar", nullable = true, length = 255)
+    @Column(name = "name_ar", nullable = false, length = 255)
     private String nameAr;
 
-    @Column(name = "name_en", nullable = true, length = 255)
+    @Column(name = "name_en", nullable = false, length = 255)
     private String nameEn;
 
     @OneToMany(mappedBy = "city", fetch = FetchType.LAZY, cascade = CascadeType.PERSIST)

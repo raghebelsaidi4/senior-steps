@@ -6,6 +6,7 @@ import net.senior.dal.annotation.Category;
 import jakarta.persistence.criteria.CriteriaBuilder;
 import jakarta.persistence.criteria.CriteriaQuery;
 import jakarta.persistence.criteria.Root;
+import org.hibernate.Session;
 
 import java.util.List;
 
@@ -360,5 +361,51 @@ public class ProductRepository extends AbstractEntityRepository<Product> {
         return getCurrentSession()
                 .createQuery(query)
                 .getSingleResult();
+    }
+
+    public Product findByIdAndProviderId(
+            Integer productId,
+            Integer providerId
+    ) {
+        Session session = getCurrentSession();
+
+        return session.createQuery("""
+                        SELECT p
+                        FROM Product p
+                        WHERE p.id = :productId
+                          AND p.category.provider.id = :providerId
+                        """, Product.class)
+                .setParameter("productId", productId)
+                .setParameter("providerId", providerId)
+                .uniqueResult();
+    }
+
+    public List<Product> findByProviderId(Integer providerId) {
+        Session session = getCurrentSession();
+
+        return session.createQuery("""
+                        SELECT p
+                        FROM Product p
+                        WHERE p.category.provider.id = :providerId
+                        """, Product.class)
+                .setParameter("providerId", providerId)
+                .getResultList();
+    }
+
+    public List<Product> findByProviderIdAndActive(
+            Integer providerId,
+            Boolean active
+    ) {
+        Session session = getCurrentSession();
+
+        return session.createQuery("""
+                        SELECT p
+                        FROM Product p
+                        WHERE p.category.provider.id = :providerId
+                          AND p.active = :active
+                        """, Product.class)
+                .setParameter("providerId", providerId)
+                .setParameter("active", active)
+                .getResultList();
     }
 }

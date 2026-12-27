@@ -3,13 +3,14 @@ package net.senior.dal.repository;
 import java.util.List;
 
 public interface CommonRepository<E> {
-    public E add(E entity);
 
-    public E update(E entity);
+    E add(E entity);
 
-    public void delete(Integer id);
+    E update(E entity);
 
-    public E findById(Integer id);
+    void delete(Integer id);
 
-    public List<E> findAll();
+    E findById(Integer id);
+
+    List<E> findAll();
 }

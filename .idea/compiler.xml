@@ -12,6 +12,7 @@
         <module name="senior-common" />
         <module name="senior-dal" />
         <module name="senior-bll" />
+        <module name="senior-web-app" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>

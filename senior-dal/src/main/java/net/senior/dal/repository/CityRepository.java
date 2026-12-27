@@ -1,14 +1,17 @@
 package net.senior.dal.repository;
 
-import net.senior.dal.annotation.City;
-import net.senior.dal.util.HibernateConnectionManager;
-import org.hibernate.Session;
 import jakarta.persistence.criteria.CriteriaBuilder;
 import jakarta.persistence.criteria.CriteriaQuery;
-import jakarta.persistence.criteria.Root;
 import jakarta.persistence.criteria.Predicate;
+import jakarta.persistence.criteria.Root;
+
+import net.senior.dal.annotation.City;
+import net.senior.dal.util.HibernateConnectionManager;
+
+import org.hibernate.Session;
 
 import java.util.List;
+import java.util.Locale;
 
 public class CityRepository extends AbstractEntityRepository<City> {
 
@@ -43,9 +46,8 @@ public class CityRepository extends AbstractEntityRepository<City> {
 
         Root<City> root = criteria.from(City.class);
 
-        Predicate condition = builder.equal(root.get("nameAr"), nameAr);
-
-        criteria.select(root).where(condition);
+        criteria.select(root)
+                .where(builder.equal(root.get("nameAr"), nameAr));
 
         return session.createQuery(criteria).uniqueResult();
     }
@@ -62,10 +64,7 @@ public class CityRepository extends AbstractEntityRepository<City> {
         Root<City> root = criteria.from(City.class);
 
         criteria.select(root)
-                .where(builder.equal(
-                        root.get("nameEn"),
-                        nameEn
-                ));
+                .where(builder.equal(root.get("nameEn"), nameEn));
 
         return session.createQuery(criteria).uniqueResult();
     }
@@ -73,6 +72,10 @@ public class CityRepository extends AbstractEntityRepository<City> {
     // Search cities by Arabic name
     public List<City> searchByNameAr(String keyword) {
 
+        if (keyword == null || keyword.isBlank()) {
+            return List.of();
+        }
+
         Session session = HibernateConnectionManager.getCurrentSession();
 
         CriteriaBuilder builder = session.getCriteriaBuilder();
@@ -81,11 +84,12 @@ public class CityRepository extends AbstractEntityRepository<City> {
 
         Root<City> root = criteria.from(City.class);
 
-        criteria.select(root)
-                .where(builder.like(
-                        root.get("nameAr"),
-                        "%" + keyword + "%"
-                ));
+        Predicate condition = builder.like(
+                root.get("nameAr"),
+                "%" + keyword.trim() + "%"
+        );
+
+        criteria.select(root).where(condition);
 
         return session.createQuery(criteria).getResultList();
     }
@@ -93,6 +97,10 @@ public class CityRepository extends AbstractEntityRepository<City> {
     // Search cities by English name (case insensitive)
     public List<City> searchByNameEn(String keyword) {
 
+        if (keyword == null || keyword.isBlank()) {
+            return List.of();
+        }
+
         Session session = HibernateConnectionManager.getCurrentSession();
 
         CriteriaBuilder builder = session.getCriteriaBuilder();
@@ -101,11 +109,14 @@ public class CityRepository extends AbstractEntityRepository<City> {
 
         Root<City> root = criteria.from(City.class);
 
-        criteria.select(root)
-                .where(builder.like(
-                        builder.lower(root.get("nameEn")),
-                        "%" + keyword.toLowerCase() + "%"
-                ));
+        String normalizedKeyword = keyword.trim().toLowerCase(Locale.ROOT);
+
+        Predicate condition = builder.like(
+                builder.lower(root.get("nameEn")),
+                "%" + normalizedKeyword + "%"
+        );
+
+        criteria.select(root).where(condition);
 
         return session.createQuery(criteria).getResultList();
     }
@@ -143,7 +154,7 @@ public class CityRepository extends AbstractEntityRepository<City> {
         return session.createQuery(criteria).getSingleResult();
     }
 
-    // Delete city by name
+    // Delete city by English name
     public int deleteByNameEn(String nameEn) {
 
         Session session = HibernateConnectionManager.getCurrentSession();
@@ -154,11 +165,8 @@ public class CityRepository extends AbstractEntityRepository<City> {
 
         Root<City> root = criteria.from(City.class);
 
-        criteria.where(
-                builder.equal(root.get("nameEn"), nameEn)
-        );
+        criteria.where(builder.equal(root.get("nameEn"), nameEn));
 
-        return session.createMutationQuery(criteria)
-                .executeUpdate();
+        return session.createMutationQuery(criteria).executeUpdate();
     }
 }
