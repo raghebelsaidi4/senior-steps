@@ -134,7 +134,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // المدن والمناطق (City / Area)
+    //  (City / Area)
     // =========================================================
 
     public CityBean addCity(CityBean cityBean) {
@@ -210,7 +210,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // مقدمو الخدمة (Provider)
+    //  (Provider)
     // =========================================================
 
     public ProviderBean addProvider(ProviderBean providerBean, String lang) {
@@ -282,7 +282,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // الفروع (Branch)
+    //  (Branch)
     // =========================================================
 
     public BranchBean addBranch(BranchBean branchBean, Integer providerId, String lang) {
@@ -318,7 +318,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // مناطق التوصيل (Delivery Area)
+    //  (Delivery Area)
     // =========================================================
 
     public DeliveryAreaBean addDeliveryArea(
@@ -378,7 +378,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // التصنيفات (Category)
+    //  (Category)
     // =========================================================
 
     public CategoryBean addCategory(CategoryBean categoryBean, Integer providerId, String lang) {
@@ -410,7 +410,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // المنيو والمنتجات (Product)
+    //  (Product)
     // =========================================================
 
     public ProductBean addProduct(ProductBean productBean, Integer providerId, String lang) {
@@ -492,7 +492,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // العملاء (Consumer)
+    // ا (Consumer)
     // =========================================================
 
     public ConsumerBean registerConsumer(ConsumerBean bean) {
@@ -536,7 +536,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // عناوين العملاء (Address)
+    //  (Address)
     // =========================================================
 
     public AddressBean addAddress(AddressBean bean, Integer consumerId, String lang) {
@@ -605,7 +605,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // الطلبات (Order)
+    //  (Order)
     // =========================================================
 
     public OrderBean createOrder(OrderBean orderBean, Integer consumerId, String lang) {
@@ -683,7 +683,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // مستخدمو مقدم الخدمة (Provider User)
+    //  (Provider User)
     // =========================================================
 
     public ProviderUserBean addProviderUser(
@@ -752,7 +752,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // مديرو النظام (Admin)
+    //  (Admin)
     // =========================================================
 
     public AdminUserBean addAdmin(AdminUserBean bean) {

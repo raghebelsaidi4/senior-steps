@@ -5,26 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/senior-web-app/src/main/webapp/style.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements" beforeDir="false" afterPath="$PROJECT_DIR$/requirements" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/SeniorBLGateway.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/SeniorBLGateway.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/adminUser/AdminManagerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/adminUser/AdminManagerImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/consumer/ConsumerManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/consumer/ConsumerManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/consumer/ConsumerManagerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/consumer/ConsumerManagerImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/providerUser/ProviderUserManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/providerUser/ProviderUserManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/providerUser/ProviderUserManagerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/providerUser/ProviderUserManagerImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/App.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/App.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/SeniorBLGateway.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/SeniorBLGateway.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/manager/ProviderUser/ProviderUserManager.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/manager/ProviderUser/ProviderUserManager.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/manager/ProviderUser/ProviderUserManagerImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/manager/ProviderUser/ProviderUserManagerImpl.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/target/test-classes/net/senior/bll/AppTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/target/test-classes/net/senior/bll/AppTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/ConsumerAddress.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/ConsumerAddress.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-web-app/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-web-app/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-web-app/src/main/java/net/senior/web/ListAllCitiesServlet.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-web-app/src/main/java/net/senior/web/bean/ErrorResponse.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-web-app/src/main/java/net/senior/web/filter/GlobalExceptionHandlerFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-web-app/src/main/java/net/senior/web/filter/GlobalExceptionHandlerFilter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-web-app/src/main/webapp/index.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/senior-web-app/src/main/webapp/index.jsp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-web-app/target/classes/net/senior/web/ListAllCitiesServlet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-web-app/src/main/java/net/senior/web/BaseCrudServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-web-app/src/main/java/net/senior/web/BaseCrudServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-web-app/src/main/java/net/senior/web/OrderServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-web-app/src/main/java/net/senior/web/OrderServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-web-app/src/main/webapp/WEB-INF/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-web-app/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,27 +66,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.App.executor": "Debug",
-    "Application.net.senior.bll.App.executor": "Debug",
-    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "Smart Tomcat.Unnamed.executor": "Debug",
-    "Smart Tomcat.server.executor": "Debug",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/raytheon/Desktop/senior-steps",
-    "project.structure.last.edited": "Global Libraries",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.5",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.App.executor&quot;: &quot;Debug&quot;,
+    &quot;Application.net.senior.bll.App.executor&quot;: &quot;Debug&quot;,
+    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Smart Tomcat.Unnamed.executor&quot;: &quot;Debug&quot;,
+    &quot;Smart Tomcat.server.executor&quot;: &quot;Debug&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/raytheon/Desktop/senior-steps&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Global Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.5&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="net.senior.bll.manager.adminUser" />
@@ -133,16 +119,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration default="true" type="com.poratu.idea.plugins.tomcat">
-      <predefined_log_file enabled="true" id="Tomcat Localhost Log" />
-      <predefined_log_file enabled="true" id="Tomcat Access Log" />
-      <predefined_log_file id="Tomcat Catalina Log" />
-      <predefined_log_file id="Tomcat Manager Log" />
-      <predefined_log_file id="Tomcat Host Manager Log" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="server" type="com.poratu.idea.plugins.tomcat">
       <predefined_log_file enabled="true" id="Tomcat Localhost Log" />
       <predefined_log_file enabled="true" id="Tomcat Access Log" />
@@ -152,9 +128,6 @@
       <option name="catalinaBase" value="C:\Users\raytheon\.SmartTomcat\senior-steps\senior-web-app" />
       <option name="contextPath" value="/senior-web-app" />
       <option name="docBase" value="$PROJECT_DIR$/senior-web-app/src/main/webapp" />
-      <option name="envOptions">
-        <map />
-      </option>
       <option name="extraClassPath" value="" />
       <option name="tomcatInfo">
         <TomcatInfo>

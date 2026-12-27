@@ -11,7 +11,7 @@ import java.sql.Time;
 import java.util.List;
 import java.util.UUID;
 
-/** المنطق المشترك: list / new / edit / save / delete */
+/** shared logic: list / new / edit / save / delete */
 public abstract class BaseCrudServlet<T> extends HttpServlet {
     protected final SeniorBLGateway gateway = new SeniorBLGateway();
     private final String view;
@@ -99,7 +99,6 @@ public abstract class BaseCrudServlet<T> extends HttpServlet {
         return "en".equals(req.getParameter("lang")) ? "en" : "ar";
     }
 
-    /** ينقل قيم الفورم إلى الـ bean حسب نوع كل property */
     static void bind(HttpServletRequest req, Object bean) {
         try {
             for (PropertyDescriptor p : Introspector.getBeanInfo(bean.getClass()).getPropertyDescriptors()) {

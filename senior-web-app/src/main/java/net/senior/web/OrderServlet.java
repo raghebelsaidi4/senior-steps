@@ -9,7 +9,6 @@ import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.*;
 import java.io.IOException;
 
-/** العميل: إنشاء وإلغاء. مقدم الخدمة: تغيير الحالة. لا يوجد حذف للطلبات. */
 @WebServlet("/orders")
 public class OrderServlet extends HttpServlet {
     private final SeniorBLGateway gateway = new SeniorBLGateway();

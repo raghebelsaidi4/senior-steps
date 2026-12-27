@@ -5,19 +5,19 @@
 <web-app>
   <display-name>Archetype Created Web Application</display-name>
 
-  <servlet>
-    <servlet-name>ListAllCitiesServlet</servlet-name>
-    <servlet-class>net.senior.web.ListAllCitiesServlet</servlet-class>
-  </servlet>
+<!--  <servlet>-->
+<!--    <servlet-name>ListAllCitiesServlet</servlet-name>-->
+<!--    <servlet-class>net.senior.web.ListAllCitiesServlet</servlet-class>-->
+<!--  </servlet>-->
 
-  <servlet-mapping>
-    <servlet-name>ListAllCitiesServlet</servlet-name>
-    <url-pattern>/allCities</url-pattern>
-  </servlet-mapping>
+<!--  <servlet-mapping>-->
+<!--    <servlet-name>ListAllCitiesServlet</servlet-name>-->
+<!--    <url-pattern>/allCities</url-pattern>-->
+<!--  </servlet-mapping>-->
 
-  <session-config>
-    <session-timeout>
-      30
-    </session-timeout>
-  </session-config>
+<!--  <session-config>-->
+<!--    <session-timeout>-->
+<!--      30-->
+<!--    </session-timeout>-->
+<!--  </session-config>-->
 </web-app>

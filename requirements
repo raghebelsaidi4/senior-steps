@@ -1,6 +1,6 @@
-## Consumer App (mobile)
-## Provider App (mobile / web / desktop)
-## Admin / coordinator (web)
+## Consumer App (mobile) Native/ Cross Platform
+## Provider App (web) RESTful API + Angular/React / JSF + PrimeFaces
+## Admin / coordinator (web)  Servlet + JSP + JSTL
 
 ## Service : Food ordering, Pharmacy ordering / Supermarket ordering
 
