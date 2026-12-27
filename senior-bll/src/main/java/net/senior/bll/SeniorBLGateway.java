@@ -2,7 +2,6 @@ package net.senior.bll;
 
 import java.sql.Timestamp;
 import java.util.List;
-
 import net.senior.bll.manager.address.AddressManager;
 import net.senior.bll.manager.address.AddressManagerImpl;
 import net.senior.bll.manager.adminUser.AdminManager;
@@ -107,6 +106,7 @@ public class SeniorBLGateway {
         );
     }
 
+    /** للاختبارات: يسمح بتمرير Managers بديلة (mocks). */
     public SeniorBLGateway(
             LookupsManager lookupsManager,
             ProviderManager providerManager,
@@ -134,7 +134,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // ا (City / Area)
+    // المدن والمناطق (City / Area)
     // =========================================================
 
     public CityBean addCity(CityBean cityBean) {
@@ -210,7 +210,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    //  (Provider)
+    // مقدمو الخدمة (Provider)
     // =========================================================
 
     public ProviderBean addProvider(ProviderBean providerBean, String lang) {
@@ -282,7 +282,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    //  (Branch)
+    // الفروع (Branch)
     // =========================================================
 
     public BranchBean addBranch(BranchBean branchBean, Integer providerId, String lang) {
@@ -318,7 +318,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    //  (Delivery Area)
+    // مناطق التوصيل (Delivery Area)
     // =========================================================
 
     public DeliveryAreaBean addDeliveryArea(
@@ -378,7 +378,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    //  (Category)
+    // التصنيفات (Category)
     // =========================================================
 
     public CategoryBean addCategory(CategoryBean categoryBean, Integer providerId, String lang) {
@@ -410,7 +410,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    // ا (Product)
+    // المنيو والمنتجات (Product)
     // =========================================================
 
     public ProductBean addProduct(ProductBean productBean, Integer providerId, String lang) {
@@ -492,7 +492,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    //  (Consumer)
+    // العملاء (Consumer)
     // =========================================================
 
     public ConsumerBean registerConsumer(ConsumerBean bean) {
@@ -536,7 +536,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    //  (Address)
+    // عناوين العملاء (Address)
     // =========================================================
 
     public AddressBean addAddress(AddressBean bean, Integer consumerId, String lang) {
@@ -605,7 +605,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    //  (Order)
+    // الطلبات (Order)
     // =========================================================
 
     public OrderBean createOrder(OrderBean orderBean, Integer consumerId, String lang) {
@@ -683,7 +683,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    //  (Provider User)
+    // مستخدمو مقدم الخدمة (Provider User)
     // =========================================================
 
     public ProviderUserBean addProviderUser(
@@ -752,7 +752,7 @@ public class SeniorBLGateway {
     }
 
     // =========================================================
-    //  (Admin)
+    // مديرو النظام (Admin)
     // =========================================================
 
     public AdminUserBean addAdmin(AdminUserBean bean) {
@@ -797,5 +797,13 @@ public class SeniorBLGateway {
 
     public Long countAdmins() {
         return adminManager.countAdmins();
+    }
+
+    public ConsumerBean authenticateConsumer(String login, String password) {
+        return consumerManager.authenticateConsumer(login, password);
+    }
+
+    public ProviderUserBean authenticateProviderUser(String login, String password) {
+        return providerUserManager.authenticateProviderUser(login, password);
     }
 }

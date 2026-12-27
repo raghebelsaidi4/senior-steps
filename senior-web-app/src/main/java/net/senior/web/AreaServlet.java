@@ -1,0 +1,23 @@
+package net.senior.web;
+
+import net.senior.common.bean.AreaBean;
+import javax.servlet.annotation.WebServlet;
+import java.util.List;
+
+@WebServlet("/areas")
+public class AreaServlet extends BaseCrudServlet<AreaBean> {
+    public AreaServlet() { super("areas", null); }
+
+    @Override protected AreaBean newBean() { return new AreaBean(); }
+
+    @Override protected List<AreaBean> list(Integer owner, String lang) { return gateway.findAllAreas(lang); }
+
+    @Override protected AreaBean find(Integer id, Integer owner, String lang) { return gateway.findAreaById(id, lang); }
+
+    @Override protected void save(AreaBean bean, boolean isNew, Integer owner, String lang) {
+        if (isNew) gateway.addArea(bean, lang);
+        else gateway.updateArea(bean, lang);
+    }
+
+    @Override protected void delete(Integer id, Integer owner) { gateway.deleteArea(id); }
+}

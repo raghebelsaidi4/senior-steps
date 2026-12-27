@@ -57,9 +57,10 @@ public class ConsumerManagerImpl implements ConsumerManager {
 
             consumer.setEmail(email);
             consumer.setPhone(phone);
-//            consumer.setPassword(
-//                    passwordEncoder.encode(bean.getPassword().trim())
-//            );
+if (bean.getPassword() == null || bean.getPassword().length() < 8) {
+                throw new net.senior.bll.exception.ValidationException("Password must contain at least 8 characters");
+            }
+            consumer.setPassword(net.senior.bll.security.PasswordHasher.hash(bean.getPassword()));
 
             consumerRepository.add(consumer);
 
@@ -95,15 +96,12 @@ public class ConsumerManagerImpl implements ConsumerManager {
             consumer.setGender(bean.getGender().trim());
 
 //            // Update password only when a new password is provided.
-//            if (bean.getPassword() != null
-//                    && !bean.getPassword().isBlank()) {
-//
-//                validatePassword(bean.getPassword());
-//
-//                consumer.setPassword(
-//                        passwordEncoder.encode(bean.getPassword().trim())
-//                );
-//            }
+if (bean.getPassword() != null && !bean.getPassword().isEmpty()) {
+                if (bean.getPassword().length() < 8) {
+                    throw new net.senior.bll.exception.ValidationException("Password must contain at least 8 characters");
+                }
+                consumer.setPassword(net.senior.bll.security.PasswordHasher.hash(bean.getPassword()));
+            }
 
             Consumer updatedConsumer =
                     consumerRepository.update(consumer);
@@ -412,5 +410,15 @@ public class ConsumerManagerImpl implements ConsumerManager {
                     "Phone number is already registered."
             );
         }
+    }
+
+    @Override
+    public net.senior.common.bean.ConsumerBean authenticateConsumer(String login, String password) {
+        return net.senior.dal.util.HibernateConnectionManager.executeInTransaction(session -> {
+            if (login == null || password == null) return null;
+            var user = login.contains("@") ? consumerRepository.findByEmail(login.trim()) : consumerRepository.findByPhone(login.trim());
+            if (user == null || !net.senior.bll.security.PasswordHasher.verify(password, user.getPassword())) return null;
+            return consumerTransformer.transformFromEntityToBean(user, null);
+        });
     }
 }

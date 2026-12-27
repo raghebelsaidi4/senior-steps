@@ -31,4 +31,6 @@ public interface ConsumerManager {
 
     // Statistics
     Long countConsumers();
+
+    net.senior.common.bean.ConsumerBean authenticateConsumer(String login, String password);
 }

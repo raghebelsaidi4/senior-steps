@@ -68,6 +68,7 @@ public class ProviderUserManagerImpl
             user.setActive(bean.getActive() == null ? true : bean.getActive());
             user.setProvider(provider);
             user.setBranch(branch);
+            user.setPassword(net.senior.bll.security.PasswordHasher.hash(bean.getPassword()));
 
             ProviderUser savedUser = providerUserRepository.add(user);
 
@@ -113,11 +114,9 @@ public class ProviderUserManagerImpl
 
             // use passwordEncoder later
             // An empty password means keep the current password.
-//            if (!isBlank(bean.getPassword())) {
-//                existingUser.setPassword(
-//                        passwordEncoder.encode(bean.getPassword())
-//                );
-//            }
+if (!isBlank(bean.getPassword())) {
+                existingUser.setPassword(net.senior.bll.security.PasswordHasher.hash(bean.getPassword()));
+            }
 
             ProviderUser updatedUser =
                     providerUserRepository.update(existingUser);
@@ -448,5 +447,15 @@ public class ProviderUserManagerImpl
 
     private boolean isBlank(String value) {
         return value == null || value.trim().isEmpty();
+    }
+
+    @Override
+    public net.senior.common.bean.ProviderUserBean authenticateProviderUser(String login, String password) {
+        return net.senior.dal.util.HibernateConnectionManager.executeInTransaction(session -> {
+            if (login == null || password == null) return null;
+            var user = providerUserRepository.findByUsername(login.trim());
+            if (user == null || !Boolean.TRUE.equals(user.getActive()) || !net.senior.bll.security.PasswordHasher.verify(password, user.getPassword())) return null;
+            return transformer.transformFromEntityToBean(user, "ar");
+        });
     }
 }

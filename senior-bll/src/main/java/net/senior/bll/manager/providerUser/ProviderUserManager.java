@@ -57,4 +57,6 @@ public interface ProviderUserManager {
     );
 
     Long countProviderUsers(Integer providerId);
+
+    net.senior.common.bean.ProviderUserBean authenticateProviderUser(String login, String password);
 }

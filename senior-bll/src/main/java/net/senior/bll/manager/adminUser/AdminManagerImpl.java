@@ -48,9 +48,7 @@ public class AdminManagerImpl implements AdminManager {
 
             admin.setUsername(username);
 
-//            admin.setPassword(
-//                    passwordEncoder.encode(bean.getPassword())
-//            );
+admin.setPassword(net.senior.bll.security.PasswordHasher.hash(bean.getPassword()));
 
             admin.setActive(
                     bean.getActive() == null ? true : bean.getActive()
@@ -90,11 +88,9 @@ public class AdminManagerImpl implements AdminManager {
             }
 
             // Change password only when a new password is provided.
-//            if (!isBlank(bean.getPassword())) {
-//                existingAdmin.setPassword(
-//                        passwordEncoder.encode(bean.getPassword())
-//                );
-//            }
+if (!isBlank(bean.getPassword())) {
+                existingAdmin.setPassword(net.senior.bll.security.PasswordHasher.hash(bean.getPassword()));
+            }
 
             AdminUser updatedAdmin =
                     adminUserRepository.update(existingAdmin);
@@ -279,16 +275,9 @@ public class AdminManagerImpl implements AdminManager {
                     .findByUsername(username.trim());
 
             // Use the same message for invalid username and password.
-//            if (admin == null
-//                    || admin.getPassword() == null
-//                    || !passwordEncoder.matches(
-//                    password,
-//                    admin.getPassword())) {
-//
-//                throw new BusinessException(
-//                        "Invalid username or password"
-//                );
-//            }
+if (admin == null || !net.senior.bll.security.PasswordHasher.verify(password, admin.getPassword())) {
+                throw new BusinessException("Invalid username or password");
+            }
 
             if (!Boolean.TRUE.equals(admin.getActive())) {
                 throw new BusinessException("Admin account is inactive");
