@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="net.senior.spring.dal.entity.City" table="city">
+        <id name="id" column="id" type="integer">
+            <generator class="identity"/>
+        </id>
+        <property name="nameAr" type="string">
+            <column name="name_ar" length="255" not-null="true" unique-key="uk_city_name_ar"/>
+        </property>
+        <property name="nameEn" type="string">
+            <column name="name_en" length="255" not-null="true" unique-key="uk_city_name_en"/>
+        </property>
+        <set name="areas" inverse="true" lazy="true" cascade="persist">
+            <key column="city_id"/>
+            <one-to-many class="net.senior.spring.dal.entity.Area"/>
+        </set>
+        <set name="consumerAddresses" inverse="true" lazy="true">
+            <key column="city_id"/>
+            <one-to-many class="net.senior.spring.dal.entity.ConsumerAddress"/>
+        </set>
+    </class>
+</hibernate-mapping>

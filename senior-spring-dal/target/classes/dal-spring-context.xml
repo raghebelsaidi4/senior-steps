@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:tx="http://www.springframework.org/schema/tx"
+       xmlns:aop="http://www.springframework.org/schema/aop"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context https://www.springframework.org/schema/context/spring-context.xsd
+           http://www.springframework.org/schema/tx https://www.springframework.org/schema/tx/spring-tx.xsd
+           http://www.springframework.org/schema/aop https://www.springframework.org/schema/aop/spring-aop.xsd">
+
+    <context:property-placeholder location="classpath:db.properties"/>
+
+    <!-- Connection pool -->
+    <bean id="dataSource" class="org.apache.commons.dbcp2.BasicDataSource" destroy-method="close">
+        <property name="driverClassName" value="${db.driver}"/>
+        <property name="url" value="${db.url}"/>
+        <property name="username" value="${db.username}"/>
+        <property name="password" value="${db.password}"/>
+        <property name="initialSize" value="2"/>
+        <property name="maxTotal" value="10"/>
+    </bean>
+
+    <!-- Hibernate with XML mappings -->
+    <bean id="sessionFactory" class="org.springframework.orm.jpa.hibernate.LocalSessionFactoryBean">
+        <property name="dataSource" ref="dataSource"/>
+<!--        <property name="mappingResources">-->
+        <property name="annotatedClasses">
+            <list>
+                <value>net.senior.spring.dal.entity.City</value>
+                <value>net.senior.spring.dal.entity.Provider</value>
+                <value>net.senior.spring.dal.entity.Branch</value>
+                <value>net.senior.spring.dal.entity.ProviderUser</value>
+                <value>net.senior.spring.dal.entity.Category</value>
+                <value>net.senior.spring.dal.entity.Product</value>
+                <value>net.senior.spring.dal.entity.Area</value>
+                <value>net.senior.spring.dal.entity.ConsumerAddress</value>
+                <value>net.senior.spring.dal.entity.Order</value>
+                <value>net.senior.spring.dal.entity.AdminUser</value>
+                <value>net.senior.spring.dal.entity.OrderItem</value>
+                <value>net.senior.spring.dal.entity.DeliveryArea</value>
+                <value>net.senior.spring.dal.entity.Consumer</value>
+            </list>
+        </property>
+        <property name="hibernateProperties">
+            <props>
+                <prop key="hibernate.dialect">${hibernate.dialect}</prop>
+                <prop key="hibernate.hbm2ddl.auto">${hibernate.hbm2ddl.auto}</prop>
+                <prop key="hibernate.show_sql">${hibernate.show_sql}</prop>
+            </props>
+        </property>
+    </bean>
+
+    <!-- Transactions -->
+    <bean id="transactionManager" class="org.springframework.orm.jpa.hibernate.HibernateTransactionManager">
+        <property name="sessionFactory" ref="sessionFactory"/>
+    </bean>
+
+    <tx:advice id="txAdvice" transaction-manager="transactionManager">
+        <tx:attributes>
+            <tx:method name="find*" read-only="true"/>
+            <tx:method name="search*" read-only="true"/>
+            <tx:method name="exists*" read-only="true"/>
+            <tx:method name="count*" read-only="true"/>
+            <tx:method name="*"/>
+        </tx:attributes>
+    </tx:advice>
+
+    <aop:config proxy-target-class="true">
+        <aop:pointcut id="repositoryMethods"
+                      expression="execution(public * net.senior.spring.dal.repository.*Repository.*(..))"/>
+        <aop:advisor advice-ref="txAdvice" pointcut-ref="repositoryMethods"/>
+    </aop:config>
+
+    <!-- Repositories -->
+    <bean id="baseRepo" abstract="true">
+        <property name="sessionFactory" ref="sessionFactory"/>
+    </bean>
+    <bean id="adminUserRepo" class="net.senior.spring.dal.repository.AdminUserRepository" parent="baseRepo"/>
+    <bean id="areaRepo" class="net.senior.spring.dal.repository.AreaRepository" parent="baseRepo"/>
+    <bean id="branchRepo" class="net.senior.spring.dal.repository.BranchRepository" parent="baseRepo"/>
+    <bean id="categoryRepo" class="net.senior.spring.dal.repository.CategoryRepository" parent="baseRepo"/>
+    <bean id="cityRepo" class="net.senior.spring.dal.repository.CityRepository" parent="baseRepo"/>
+    <bean id="consumerAddressRepo" class="net.senior.spring.dal.repository.ConsumerAddressRepository" parent="baseRepo"/>
+    <bean id="consumerRepo" class="net.senior.spring.dal.repository.ConsumerRepository" parent="baseRepo"/>
+    <bean id="deliveryAreaRepo" class="net.senior.spring.dal.repository.DeliveryAreaRepository" parent="baseRepo"/>
+    <bean id="orderItemRepo" class="net.senior.spring.dal.repository.OrderItemRepository" parent="baseRepo"/>
+    <bean id="orderRepo" class="net.senior.spring.dal.repository.OrderRepository" parent="baseRepo"/>
+    <bean id="productRepo" class="net.senior.spring.dal.repository.ProductRepository" parent="baseRepo"/>
+    <bean id="providerRepo" class="net.senior.spring.dal.repository.ProviderRepository" parent="baseRepo"/>
+    <bean id="providerUserRepo" class="net.senior.spring.dal.repository.ProviderUserRepository" parent="baseRepo"/>
+</beans>

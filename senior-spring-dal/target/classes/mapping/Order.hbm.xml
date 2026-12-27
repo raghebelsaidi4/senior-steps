@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="net.senior.spring.dal.entity.Order" table="`order`">
+        <id name="id" column="id" type="integer">
+            <generator class="identity"/>
+        </id>
+        <property name="orderAt" type="timestamp">
+            <column name="order_at" not-null="false"/>
+        </property>
+        <property name="deliveryFees" type="float">
+            <column name="delivery_fees" not-null="false"/>
+        </property>
+        <property name="status" type="string">
+            <column name="status" length="45" not-null="false"/>
+        </property>
+        <many-to-one name="consumer" class="net.senior.spring.dal.entity.Consumer" lazy="proxy">
+            <column name="consumer_id" not-null="false"/>
+        </many-to-one>
+        <many-to-one name="branch" class="net.senior.spring.dal.entity.Branch" lazy="proxy">
+            <column name="branch_id" not-null="false"/>
+        </many-to-one>
+        <many-to-one name="area" class="net.senior.spring.dal.entity.Area" lazy="proxy">
+            <column name="area_id" not-null="false"/>
+        </many-to-one>
+        <many-to-one name="consumerAddress" class="net.senior.spring.dal.entity.ConsumerAddress" lazy="proxy">
+            <column name="consumer_address_id" not-null="true"/>
+        </many-to-one>
+        <set name="items" inverse="true" lazy="true">
+            <key column="order_id"/>
+            <one-to-many class="net.senior.spring.dal.entity.OrderItem"/>
+        </set>
+    </class>
+</hibernate-mapping>

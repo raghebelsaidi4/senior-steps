@@ -9,10 +9,11 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="senior-common" />
         <module name="senior-dal" />
         <module name="senior-restful-api" />
         <module name="senior-bll" />
+        <module name="senior-spring-bl" />
+        <module name="senior-common" />
         <module name="senior-web-app" />
         <module name="senior-spring-dal" />
       </profile>

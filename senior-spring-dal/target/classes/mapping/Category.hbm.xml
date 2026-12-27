@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="net.senior.spring.dal.entity.Category" table="category">
+        <id name="id" column="id" type="integer">
+            <generator class="identity"/>
+        </id>
+        <property name="nameAr" type="string">
+            <column name="name_ar" length="255" not-null="false" unique-key="uk_category_0"/>
+        </property>
+        <property name="nameEn" type="string">
+            <column name="name_en" length="255" not-null="false" unique-key="uk_category_1"/>
+        </property>
+        <property name="descriptionAr" type="text">
+            <column name="description_ar" sql-type="TEXT" not-null="true"/>
+        </property>
+        <property name="descriptionEn" type="text">
+            <column name="description_en" sql-type="TEXT" not-null="true"/>
+        </property>
+        <many-to-one name="provider" class="net.senior.spring.dal.entity.Provider" lazy="proxy">
+            <column name="provider_id" not-null="true" unique-key="uk_category_0,uk_category_1"/>
+        </many-to-one>
+        <set name="products" inverse="true" lazy="true">
+            <key column="category_id"/>
+            <one-to-many class="net.senior.spring.dal.entity.Product"/>
+        </set>
+    </class>
+</hibernate-mapping>

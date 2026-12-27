@@ -4,10 +4,11 @@ import jakarta.persistence.criteria.*;
 import net.senior.spring.dal.entity.Category;
 import net.senior.spring.dal.entity.Provider;
 import org.hibernate.Session;
+import org.springframework.stereotype.Repository;
 
 import java.util.List;
 
-
+@Repository
 public class CategoryRepository extends AbstractEntityRepository<Category> {
 
     public CategoryRepository() {

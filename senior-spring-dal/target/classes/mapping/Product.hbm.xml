@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="net.senior.spring.dal.entity.Product" table="product">
+        <id name="id" column="id" type="integer">
+            <generator class="identity"/>
+        </id>
+        <property name="nameAr" type="string">
+            <column name="name_ar" length="45" not-null="true"/>
+        </property>
+        <property name="nameEn" type="string">
+            <column name="name_en" length="45" not-null="true"/>
+        </property>
+        <property name="descriptionAr" type="text">
+            <column name="description_ar" sql-type="TEXT" not-null="true"/>
+        </property>
+        <property name="descriptionEn" type="text">
+            <column name="description_en" sql-type="TEXT" not-null="true"/>
+        </property>
+        <property name="price" type="float">
+            <column name="price" not-null="true"/>
+        </property>
+        <property name="active" type="boolean">
+            <column name="active" not-null="true"/>
+        </property>
+        <property name="imagePath" type="string">
+            <column name="image_path" length="255" not-null="true"/>
+        </property>
+        <many-to-one name="category" class="net.senior.spring.dal.entity.Category" lazy="proxy">
+            <column name="category_id" not-null="true"/>
+        </many-to-one>
+        <set name="orderItems" inverse="true" lazy="true">
+            <key column="product_id"/>
+            <one-to-many class="net.senior.spring.dal.entity.OrderItem"/>
+        </set>
+    </class>
+</hibernate-mapping>
