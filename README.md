@@ -309,8 +309,3 @@ Potential next steps for the repository:
 - Document the REST endpoints with OpenAPI and provide example requests.
 - Add deployment profiles and environment-specific configuration.
 
----
-
-## License
-
-No license file is currently present in the repository. Add a `LICENSE` file if you intend to grant others explicit rights to use, modify, and distribute the project.
