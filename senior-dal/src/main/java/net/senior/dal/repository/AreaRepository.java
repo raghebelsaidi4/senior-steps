@@ -5,8 +5,10 @@ import jakarta.persistence.criteria.CriteriaQuery;
 import jakarta.persistence.criteria.Join;
 import jakarta.persistence.criteria.JoinType;
 import jakarta.persistence.criteria.Root;
+
 import net.senior.dal.annotation.Area;
 import net.senior.dal.annotation.City;
+
 import org.hibernate.Session;
 
 import java.util.List;
@@ -51,6 +53,58 @@ public class AreaRepository extends AbstractEntityRepository<Area> {
 
         criteria.select(root)
                 .where(builder.equal(root.get("nameEn"), nameEn));
+
+        return session.createQuery(criteria).uniqueResult();
+    }
+
+    // Find Area by Arabic name and City ID
+    public Area findByNameArAndCityId(
+            String nameAr,
+            Integer cityId
+    ) {
+
+        Session session = getCurrentSession();
+
+        CriteriaBuilder builder = session.getCriteriaBuilder();
+
+        CriteriaQuery<Area> criteria =
+                builder.createQuery(Area.class);
+
+        Root<Area> root = criteria.from(Area.class);
+
+        criteria.select(root)
+                .where(
+                        builder.and(
+                                builder.equal(root.get("nameAr"), nameAr),
+                                builder.equal(root.get("city").get("id"), cityId)
+                        )
+                );
+
+        return session.createQuery(criteria).uniqueResult();
+    }
+
+    // Find Area by English name and City ID
+    public Area findByNameEnAndCityId(
+            String nameEn,
+            Integer cityId
+    ) {
+
+        Session session = getCurrentSession();
+
+        CriteriaBuilder builder = session.getCriteriaBuilder();
+
+        CriteriaQuery<Area> criteria =
+                builder.createQuery(Area.class);
+
+        Root<Area> root = criteria.from(Area.class);
+
+        criteria.select(root)
+                .where(
+                        builder.and(
+                                builder.equal(root.get("nameEn"), nameEn),
+                                builder.equal(root.get("city").get("id"), cityId)
+                        )
+                );
 
         return session.createQuery(criteria).uniqueResult();
     }
@@ -140,9 +194,11 @@ public class AreaRepository extends AbstractEntityRepository<Area> {
         return session.createQuery(criteria).getResultList();
     }
 
-    // Find Area by name and City ID
-    public Area findByNameEnAndCityId(
-            String nameEn, Integer cityId) {
+    // Find Area by ID and City ID
+    public Area findByIdAndCityId(
+            Integer areaId,
+            Integer cityId
+    ) {
 
         Session session = getCurrentSession();
 
@@ -153,18 +209,23 @@ public class AreaRepository extends AbstractEntityRepository<Area> {
 
         Root<Area> root = criteria.from(Area.class);
 
-        Join<Area, City> cityJoin =
-                root.join("city", JoinType.INNER);
-
         criteria.select(root)
                 .where(
                         builder.and(
-                                builder.equal(root.get("nameEn"), nameEn),
-                                builder.equal(cityJoin.get("id"), cityId)
+                                builder.equal(root.get("id"), areaId),
+                                builder.equal(root.get("city").get("id"), cityId)
                         )
                 );
 
         return session.createQuery(criteria).uniqueResult();
+    }
+
+    // Find Area by name and City ID (English)
+    public Area findByNameEnAndCityIdLegacy(
+            String nameEn,
+            Integer cityId
+    ) {
+        return findByNameEnAndCityId(nameEn, cityId);
     }
 
     // Find all Areas ordered by English name
@@ -181,6 +242,24 @@ public class AreaRepository extends AbstractEntityRepository<Area> {
 
         criteria.select(root)
                 .orderBy(builder.asc(root.get("nameEn")));
+
+        return session.createQuery(criteria).getResultList();
+    }
+
+    // Find all Areas ordered by Arabic name
+    public List<Area> findAllOrderByNameAr() {
+
+        Session session = getCurrentSession();
+
+        CriteriaBuilder builder = session.getCriteriaBuilder();
+
+        CriteriaQuery<Area> criteria =
+                builder.createQuery(Area.class);
+
+        Root<Area> root = criteria.from(Area.class);
+
+        criteria.select(root)
+                .orderBy(builder.asc(root.get("nameAr")));
 
         return session.createQuery(criteria).getResultList();
     }

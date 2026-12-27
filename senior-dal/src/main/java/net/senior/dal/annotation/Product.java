@@ -13,10 +13,10 @@ public class Product {
     @Column(name = "id")
     private Integer id;
 
-    @Column(name = "name_ar", nullable = true, length = 45)
+    @Column(name = "name_ar", nullable = false, length = 45)
     private String nameAr;
 
-    @Column(name = "name_en", nullable = true, length = 45)
+    @Column(name = "name_en", nullable = false, length = 45)
     private String nameEn;
 
     @Column(name = "description_ar", nullable = false, columnDefinition = "TEXT")
@@ -25,17 +25,17 @@ public class Product {
     @Column(name = "description_en", nullable = false, columnDefinition = "TEXT")
     private String descriptionEn;
 
-    @Column(name = "price", nullable = true)
+    @Column(name = "price", nullable = false)
     private Float price;
 
-    @Column(name = "active", nullable = true)
+    @Column(name = "active", nullable = false)
     private Boolean active;
 
     @Column(name = "image_path", nullable = false, length = 255)
     private String imagePath;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "category_id", nullable = true)
+    @JoinColumn(name = "category_id", nullable = false)
     private Category category;
 
     @OneToMany(mappedBy = "product", fetch = FetchType.LAZY)

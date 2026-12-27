@@ -5,7 +5,14 @@ import java.util.HashSet;
 import java.util.Set;
 
 @Entity
-@Table(name = "provider", uniqueConstraints = {@UniqueConstraint(columnNames = "name_ar"), @UniqueConstraint(columnNames = "name_en")})
+@Table(
+        name = "provider",
+        uniqueConstraints = {
+                @UniqueConstraint(columnNames = "name_ar"),
+                @UniqueConstraint(columnNames = "name_en"),
+                @UniqueConstraint(columnNames = "hotline")
+        }
+)
 public class Provider {
 
     @Id

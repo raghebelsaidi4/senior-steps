@@ -5,65 +5,48 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/exception/BusinessException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/exception/DuplicateResourceException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/exception/ValidationException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/LookupsManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/impl/LookupsManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/transformer/CommonTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/transformer/ProductTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/constant/SeniorConstant.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-web-app/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-web-app/src/main/java/net/senior/web/ListAllCitiesServlet.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-web-app/src/main/java/net/senior/web/bean/ErrorResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-web-app/src/main/java/net/senior/web/filter/GlobalExceptionHandlerFilter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-web-app/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-web-app/src/main/webapp/index.jsp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/exception/ResourceNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/branch/BranchManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/branch/BranchManagerImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/category/CategoryManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/category/CategoryManagerImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/menu/MenuManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/menu/MenuManagerImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/provider/ProviderManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/provider/ProviderManagerImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/transformer/AreaTransformer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/transformer/BranchTransformer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/AreaBean.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/BranchBean.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/CategoryBean.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/ProviderBean.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/senior-bll/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/App.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/SeniorBLGateway.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/SeniorBLGateway.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/transformer/CityTransformer.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/transformer/CityTransformer.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/CityBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/CityBean.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/ProductBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-common/src/main/java/net/senior/common/bean/ProductBean.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/App.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/City.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/City.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/AbstractEntityRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/AbstractEntityRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/CategoryRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/CategoryRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/CityRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/CityRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/CommonRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/CommonRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/util/HibernateConnectionManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/util/HibernateConnectionManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/App.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/App.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/AdminUser.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/AdminUser.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/LookupsManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/lookup/LookupsManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/MenuManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/impl/LookupsManagerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/lookup/LookupsManagerImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/src/main/java/net/senior/bll/manager/impl/MenuManagerImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/App.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/App.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/SeniorBLGateway.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/SeniorBLGateway.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/manager/LookupsManager.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/manager/MenuManager.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/manager/impl/LookupsManagerImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/manager/impl/MenuManagerImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/transformer/CityTransformer.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/transformer/CityTransformer.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/transformer/CommonTransformer.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-bll/target/classes/net/senior/bll/transformer/CommonTransformer.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-common/target/classes/net/senior/common/bean/ProductBean.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-common/target/classes/net/senior/common/bean/ProductBean.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Area.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Area.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Branch.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Branch.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Category.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Category.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Product.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Product.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Provider.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/annotation/Provider.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/AreaRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/src/main/java/net/senior/dal/repository/AreaRepository.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Area.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Area.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Branch.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Branch.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Category.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Category.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/City.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/City.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Consumer.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Consumer.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/ConsumerAddress.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/ConsumerAddress.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/DeliveryArea.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/DeliveryArea.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Order.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Order.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/OrderItem.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/OrderItem.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Product.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Product.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Provider.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/Provider.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/ProviderUser.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/annotation/ProviderUser.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/AdminUser.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/AdminUser.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Area.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Area.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Branch.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Branch.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Category.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Category.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/City.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/City.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Consumer.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Consumer.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/ConsumerAddress.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/ConsumerAddress.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/DeliveryArea.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/DeliveryArea.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Order.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Order.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/OrderItem.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/OrderItem.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Product.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Product.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Provider.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/Provider.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/ProviderUser.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/entity/ProviderUser.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/util/HibernateConnectionManager.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/util/HibernateConnectionManager.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/repository/AreaRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/repository/AreaRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/repository/CategoryRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/repository/CategoryRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/repository/ProductRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-dal/target/classes/net/senior/dal/repository/ProductRepository.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -73,6 +56,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Exception" />
         <option value="Interface" />
         <option value="Class" />
       </list>

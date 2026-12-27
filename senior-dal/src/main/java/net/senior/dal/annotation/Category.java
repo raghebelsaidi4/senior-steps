@@ -6,7 +6,17 @@ import java.util.HashSet;
 import java.util.Set;
 
 @Entity
-@Table(name = "category")
+@Table(
+        name = "category",
+        uniqueConstraints = {
+                @UniqueConstraint(
+                        columnNames = {"name_ar", "provider_id"}
+                ),
+                @UniqueConstraint(
+                        columnNames = {"name_en", "provider_id"}
+                )
+        }
+)
 public class Category {
 
     @Id
@@ -27,7 +37,7 @@ public class Category {
     private String descriptionEn;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "provider_id", nullable = true)
+    @JoinColumn(name = "provider_id", nullable = false)
     private Provider provider;
 
     @OneToMany(mappedBy = "category", fetch = FetchType.LAZY)

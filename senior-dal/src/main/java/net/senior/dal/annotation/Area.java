@@ -1,3 +1,4 @@
+
 package net.senior.dal.annotation;
 
 import jakarta.persistence.*;
@@ -5,7 +6,19 @@ import java.util.HashSet;
 import java.util.Set;
 
 @Entity
-@Table(name = "area")
+@Table(
+        name = "area",
+        uniqueConstraints = {
+                @UniqueConstraint(
+                        name = "uk_area_name_ar_city",
+                        columnNames = {"name_ar", "city_id"}
+                ),
+                @UniqueConstraint(
+                        name = "uk_area_name_en_city",
+                        columnNames = {"name_en", "city_id"}
+                )
+        }
+)
 public class Area {
 
     @Id
@@ -13,14 +26,14 @@ public class Area {
     @Column(name = "id")
     private Integer id;
 
-    @Column(name = "name_ar", nullable = true, length = 255)
+    @Column(name = "name_ar", nullable = false, length = 255)
     private String nameAr;
 
-    @Column(name = "name_en", nullable = true, length = 255)
+    @Column(name = "name_en", nullable = false, length = 255)
     private String nameEn;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "city_id", nullable = true)
+    @JoinColumn(name = "city_id", nullable = false)
     private City city;
 
     @OneToMany(mappedBy = "area", fetch = FetchType.LAZY)
@@ -34,6 +47,7 @@ public class Area {
 
     public Area() {
     }
+
     public Area(City city, String nameAr, String nameEn) {
         this.city = city;
         this.nameAr = nameAr;

@@ -38,11 +38,11 @@ public class Branch {
     private Time closeAt;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "area_id", nullable = true)
+    @JoinColumn(name = "area_id", nullable = false)
     private Area area;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "provider_id", nullable = true)
+    @JoinColumn(name = "provider_id", nullable = false)
     private Provider provider;
 
     @OneToMany(mappedBy = "branch", fetch = FetchType.LAZY)
