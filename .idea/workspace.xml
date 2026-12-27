@@ -5,24 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/senior-restful-api/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-restful-api/src/main/java/net/senior/rest/api/App.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-restful-api/src/test/java/net/senior/rest/api/AppTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-restful-api/src/main/resources/web.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/senior-web-app/conf/catalina.policy" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/senior-web-app/conf/catalina.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/senior-web-app/conf/context.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/senior-web-app/conf/jaspic-providers.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/senior-web-app/conf/jaspic-providers.xsd" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/senior-web-app/conf/logging.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/senior-web-app/conf/server.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/senior-web-app/conf/tomcat-users.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/senior-web-app/conf/tomcat-users.xsd" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.smarttomcat/senior-web-app/conf/web.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements" beforeDir="false" afterPath="$PROJECT_DIR$/requirements" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-bll/src/test/java/net/senior/bll/AppTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-common/src/test/java/net/senior/common/AppTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-dal/src/test/java/net/senior/dal/AppTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-restful-api/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-restful-api/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-restful-api/src/main/java/net/senior/rest/api/App.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-restful-api/src/test/java/net/senior/rest/api/AppTest.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
