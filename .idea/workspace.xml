@@ -5,71 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/App.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/SeniorBLGateway.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/exception/BusinessException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/exception/DuplicateResourceException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/exception/ResourceNotFoundException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/exception/ValidationException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/address/AddressManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/address/AddressManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/adminUser/AdminManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/adminUser/AdminManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/category/CategoryManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/category/CategoryManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/consumer/ConsumerManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/consumer/ConsumerManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/delivery/DeliveryManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/delivery/DeliveryManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/lookup/LookupsManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/lookup/LookupsManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/manager/BranchManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/manager/BranchManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/menu/MenuManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/menu/MenuManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/order/OrderManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/order/OrderManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/provider/ProviderManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/provider/ProviderManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/providerUser/ProviderUserManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/manager/providerUser/ProviderUserManagerImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/security/PasswordHasher.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/AddressTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/AdminUserTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/AreaTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/BranchTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/CityTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/CommonTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/ConsumerTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/DeliveryAreaTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/OrderItemTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/OrderTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/ProductTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/java/net/senior/spring/bl/transformer/ProviderUserTransformer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-bl/src/main/resources/bll-spring-context.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/App.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/AbstractEntityRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/AbstractEntityRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/CategoryRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/CategoryRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/annotationContext.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/App.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/App.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/AdminUser.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/AdminUser.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Area.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Area.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Branch.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Branch.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Category.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Category.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/City.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/City.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Consumer.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Consumer.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/ConsumerAddress.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/ConsumerAddress.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/DeliveryArea.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/DeliveryArea.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Order.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Order.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/OrderItem.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/OrderItem.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Product.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Product.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Provider.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/Provider.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/ProviderUser.class" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/target/classes/net/senior/spring/dal/entity/ProviderUser.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -129,6 +65,7 @@
   "keyToString": {
     "Application.App.executor": "Debug",
     "Application.net.senior.bll.App.executor": "Debug",
+    "Application.net.senior.spring.bl.App.executor": "Debug",
     "Application.net.senior.spring.dal.App.executor": "Debug",
     "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
