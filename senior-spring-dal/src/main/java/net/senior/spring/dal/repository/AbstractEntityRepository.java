@@ -5,8 +5,6 @@ import jakarta.persistence.criteria.CriteriaQuery;
 import jakarta.persistence.criteria.Root;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
-import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.stereotype.Repository;
 
 import java.util.List;
 import java.util.Objects;
@@ -16,7 +14,6 @@ public abstract class AbstractEntityRepository<E> implements CommonRepository<E>
 
     private final Class<E> entityType;
 
-    @Autowired
     private SessionFactory sessionFactory;
 
     public SessionFactory getSessionFactory() {
@@ -46,7 +43,7 @@ public abstract class AbstractEntityRepository<E> implements CommonRepository<E>
 
         Objects.requireNonNull(entity, "Entity cannot be null");
 
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         return session.merge(entity);
     }
@@ -56,7 +53,7 @@ public abstract class AbstractEntityRepository<E> implements CommonRepository<E>
 
         Objects.requireNonNull(id, "Entity ID cannot be null");
 
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         E entity = session.find(entityType, id);
 
@@ -70,7 +67,7 @@ public abstract class AbstractEntityRepository<E> implements CommonRepository<E>
 
         Objects.requireNonNull(id, "Entity ID cannot be null");
 
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         return session.find(entityType, id);
     }
@@ -78,7 +75,7 @@ public abstract class AbstractEntityRepository<E> implements CommonRepository<E>
     @Override
     public List<E> findAll() {
 
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         CriteriaBuilder builder = session.getCriteriaBuilder();
 

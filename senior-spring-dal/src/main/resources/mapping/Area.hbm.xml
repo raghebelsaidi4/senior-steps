@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="net.senior.spring.dal.entity.Area" table="area">
+        <id name="id" column="id" type="integer">
+            <generator class="identity"/>
+        </id>
+        <property name="nameAr" type="string">
+            <column name="name_ar" length="255" not-null="true" unique-key="uk_area_name_ar_city"/>
+        </property>
+        <property name="nameEn" type="string">
+            <column name="name_en" length="255" not-null="true" unique-key="uk_area_name_en_city"/>
+        </property>
+        <many-to-one name="city" class="net.senior.spring.dal.entity.City" lazy="proxy">
+            <column name="city_id" not-null="true" unique-key="uk_area_name_ar_city,uk_area_name_en_city"/>
+        </many-to-one>
+        <set name="branches" inverse="true" lazy="true">
+            <key column="area_id"/>
+            <one-to-many class="net.senior.spring.dal.entity.Branch"/>
+        </set>
+        <set name="deliveryAreas" inverse="true" lazy="true">
+            <key column="area_id"/>
+            <one-to-many class="net.senior.spring.dal.entity.DeliveryArea"/>
+        </set>
+        <set name="orders" inverse="true" lazy="true">
+            <key column="area_id"/>
+            <one-to-many class="net.senior.spring.dal.entity.Order"/>
+        </set>
+    </class>
+</hibernate-mapping>

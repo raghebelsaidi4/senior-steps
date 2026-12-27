@@ -5,42 +5,38 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/App.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/AdminUser.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/Area.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/Branch.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/Category.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/City.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/Consumer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/ConsumerAddress.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/DeliveryArea.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/Order.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/OrderItem.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/Product.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/Provider.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/entity/ProviderUser.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/AbstractEntityRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/AdminUserRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/AreaRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/BranchRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/CategoryRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/CityRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/CommonRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ConsumerAddressRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ConsumerRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/DeliveryAreaRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/OrderItemRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/OrderRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ProductRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ProviderRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ProviderUserRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/dal-spring-context.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/test/java/net/senior/spring/dal/AppTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/db.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/AdminUser.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/Area.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/Branch.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/Category.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/City.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/Consumer.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/ConsumerAddress.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/DeliveryArea.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/Order.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/OrderItem.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/Product.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/Provider.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/mapping/ProviderUser.hbm.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/AbstractEntityRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/AbstractEntityRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/AdminUserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/AdminUserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/AreaRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/AreaRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/BranchRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/BranchRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/CategoryRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/CategoryRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/CityRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/CityRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ConsumerAddressRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ConsumerAddressRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ConsumerRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ConsumerRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/DeliveryAreaRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/DeliveryAreaRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/OrderItemRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/OrderItemRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/OrderRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/OrderRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ProductRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ProductRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ProviderRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ProviderRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ProviderUserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/java/net/senior/spring/dal/repository/ProviderUserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/dal-spring-context.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-dal/src/main/resources/dal-spring-context.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -124,6 +120,10 @@
     </key>
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\raytheon\Desktop\senior-steps\senior-spring-dal\src\main\java\net\senior\spring\dal" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\raytheon\Desktop\senior-steps\senior-spring-dal\src\main\java\net\senior\spring\dal\repository" />
+      <recent name="C:\Users\raytheon\Desktop\senior-steps\senior-spring-dal\src\main\resources\mapping" />
     </key>
   </component>
   <component name="RunManager" selected="Application.net.senior.spring.dal.App">

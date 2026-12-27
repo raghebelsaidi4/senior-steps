@@ -13,10 +13,13 @@ public class App
 {
     public static void main( String[] args )
     {
-        ApplicationContext context = new ClassPathXmlApplicationContext("dal-spring-context.xml");
-
-        CityRepository cityRepo = context.getBean("cityRepo", CityRepository.class);
-
-        City city = new City();
+        try (ClassPathXmlApplicationContext context =
+                     new ClassPathXmlApplicationContext("dal-spring-context.xml")) {
+            CityRepository cityRepo = context.getBean("cityRepo", CityRepository.class);
+            if (cityRepo.findByNameEn("Cairo") == null) {
+                cityRepo.add(new City("Al Qahira", "Cairo"));
+            }
+            cityRepo.findAll().forEach(c -> System.out.println(c.getId() + " " + c.getNameEn()));
+        }
     }
 }

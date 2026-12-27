@@ -10,7 +10,6 @@ import net.senior.spring.dal.entity.ProviderUser;
 
 import java.util.List;
 
-import static net.senior.dal.util.HibernateConnectionManager.getCurrentSession;
 
 public class ProviderUserRepository extends AbstractEntityRepository<ProviderUser> {
 

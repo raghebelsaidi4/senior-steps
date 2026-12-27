@@ -9,7 +9,6 @@ import org.hibernate.Session;
 import java.sql.Time;
 import java.util.List;
 
-import static net.senior.dal.util.HibernateConnectionManager.getCurrentSession;
 
 public class BranchRepository extends AbstractEntityRepository<Branch> {
 

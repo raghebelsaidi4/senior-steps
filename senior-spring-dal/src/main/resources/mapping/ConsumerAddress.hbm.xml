@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="net.senior.spring.dal.entity.ConsumerAddress" table="consumer_address">
+        <id name="id" column="id" type="integer">
+            <generator class="identity"/>
+        </id>
+        <property name="street" type="string">
+            <column name="street" length="100" not-null="false"/>
+        </property>
+        <property name="building" type="string">
+            <column name="building" length="100" not-null="false"/>
+        </property>
+        <property name="flat" type="string">
+            <column name="flat" length="100" not-null="false"/>
+        </property>
+        <property name="floor" type="string">
+            <column name="floor" length="100" not-null="false"/>
+        </property>
+        <property name="landmark" type="string">
+            <column name="landmark" length="255" not-null="true"/>
+        </property>
+        <property name="lat" type="big_decimal">
+            <column name="lat" not-null="true"/>
+        </property>
+        <property name="lng" type="big_decimal">
+            <column name="lng" not-null="true"/>
+        </property>
+        <property name="active" type="boolean">
+            <column name="active" not-null="false"/>
+        </property>
+        <property name="label" type="string">
+            <column name="label" length="45" not-null="true"/>
+        </property>
+        <many-to-one name="city" class="net.senior.spring.dal.entity.City" lazy="proxy">
+            <column name="city_id" not-null="true"/>
+        </many-to-one>
+        <many-to-one name="consumer" class="net.senior.spring.dal.entity.Consumer" lazy="proxy">
+            <column name="consumer_id" not-null="true"/>
+        </many-to-one>
+        <set name="orders" inverse="true" lazy="true">
+            <key column="consumer_address_id"/>
+            <one-to-many class="net.senior.spring.dal.entity.Order"/>
+        </set>
+    </class>
+</hibernate-mapping>

@@ -9,7 +9,6 @@ import org.hibernate.Session;
 
 import java.util.List;
 
-import static net.senior.dal.util.HibernateConnectionManager.getCurrentSession;
 
 public class ProductRepository extends AbstractEntityRepository<Product> {
 
@@ -362,6 +361,7 @@ public class ProductRepository extends AbstractEntityRepository<Product> {
                 .getSingleResult();
     }
 
+
     public Product findByIdAndProviderId(
             Integer productId,
             Integer providerId
@@ -369,11 +369,12 @@ public class ProductRepository extends AbstractEntityRepository<Product> {
         Session session = getCurrentSession();
 
         return session.createQuery("""
-                        SELECT p
-                        FROM Product p
-                        WHERE p.id = :productId
-                          AND p.category.provider.id = :providerId
-                        """, Product.class)
+                    SELECT p
+                    FROM Product p
+                    JOIN p.category c
+                    WHERE p.id = :productId
+                      AND c.provider.id = :providerId
+                    """, Product.class)
                 .setParameter("productId", productId)
                 .setParameter("providerId", providerId)
                 .uniqueResult();
@@ -383,10 +384,11 @@ public class ProductRepository extends AbstractEntityRepository<Product> {
         Session session = getCurrentSession();
 
         return session.createQuery("""
-                        SELECT p
-                        FROM Product p
-                        WHERE p.category.provider.id = :providerId
-                        """, Product.class)
+                    SELECT p
+                    FROM Product p
+                    JOIN p.category c
+                    WHERE c.provider.id = :providerId
+                    """, Product.class)
                 .setParameter("providerId", providerId)
                 .getResultList();
     }
@@ -398,13 +400,15 @@ public class ProductRepository extends AbstractEntityRepository<Product> {
         Session session = getCurrentSession();
 
         return session.createQuery("""
-                        SELECT p
-                        FROM Product p
-                        WHERE p.category.provider.id = :providerId
-                          AND p.active = :active
-                        """, Product.class)
+                    SELECT p
+                    FROM Product p
+                    JOIN p.category c
+                    WHERE c.provider.id = :providerId
+                      AND p.active = :active
+                    """, Product.class)
                 .setParameter("providerId", providerId)
                 .setParameter("active", active)
                 .getResultList();
     }
+
 }

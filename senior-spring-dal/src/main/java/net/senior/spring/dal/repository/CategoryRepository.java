@@ -7,7 +7,6 @@ import org.hibernate.Session;
 
 import java.util.List;
 
-import static net.senior.dal.util.HibernateConnectionManager.getCurrentSession;
 
 public class CategoryRepository extends AbstractEntityRepository<Category> {
 

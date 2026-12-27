@@ -3,13 +3,11 @@ package net.senior.spring.dal.repository;
 import jakarta.persistence.criteria.CriteriaBuilder;
 import jakarta.persistence.criteria.CriteriaQuery;
 import jakarta.persistence.criteria.Root;
-import net.senior.dal.annotation.*;
 import net.senior.spring.dal.entity.*;
 
 import java.sql.Timestamp;
 import java.util.List;
 
-import static net.senior.dal.util.HibernateConnectionManager.getCurrentSession;
 
 public class OrderRepository extends AbstractEntityRepository<Order> {
 

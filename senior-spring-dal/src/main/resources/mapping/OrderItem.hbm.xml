@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="net.senior.spring.dal.entity.OrderItem" table="order_item">
+        <id name="id" column="id" type="integer">
+            <generator class="identity"/>
+        </id>
+        <property name="quantity" type="integer">
+            <column name="quantity" not-null="false"/>
+        </property>
+        <property name="price" type="float">
+            <column name="price" not-null="false"/>
+        </property>
+        <many-to-one name="product" class="net.senior.spring.dal.entity.Product" lazy="proxy">
+            <column name="product_id" not-null="false"/>
+        </many-to-one>
+        <many-to-one name="order" class="net.senior.spring.dal.entity.Order" lazy="proxy">
+            <column name="order_id" not-null="false"/>
+        </many-to-one>
+    </class>
+</hibernate-mapping>

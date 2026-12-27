@@ -6,12 +6,10 @@ import jakarta.persistence.criteria.Predicate;
 import jakarta.persistence.criteria.Root;
 import net.senior.spring.dal.entity.City;
 import org.hibernate.Session;
-import org.springframework.stereotype.Repository;
 
 import java.util.List;
 import java.util.Locale;
 
-@Repository
 public class CityRepository extends AbstractEntityRepository<City> {
 
     public CityRepository() {
@@ -21,7 +19,7 @@ public class CityRepository extends AbstractEntityRepository<City> {
     // Find all cities
     public List<City> findAll() {
 
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         CriteriaBuilder builder = session.getCriteriaBuilder();
 
@@ -37,7 +35,7 @@ public class CityRepository extends AbstractEntityRepository<City> {
     // Find city by Arabic name
     public City findByNameAr(String nameAr) {
 
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         CriteriaBuilder builder = session.getCriteriaBuilder();
 
@@ -54,7 +52,7 @@ public class CityRepository extends AbstractEntityRepository<City> {
     // Find city by English name
     public City findByNameEn(String nameEn) {
 
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         CriteriaBuilder builder = session.getCriteriaBuilder();
 
@@ -71,11 +69,7 @@ public class CityRepository extends AbstractEntityRepository<City> {
     // Search cities by Arabic name
     public List<City> searchByNameAr(String keyword) {
 
-        if (keyword == null || keyword.isBlank()) {
-            return List.of();
-        }
-
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         CriteriaBuilder builder = session.getCriteriaBuilder();
 
@@ -96,11 +90,7 @@ public class CityRepository extends AbstractEntityRepository<City> {
     // Search cities by English name (case insensitive)
     public List<City> searchByNameEn(String keyword) {
 
-        if (keyword == null || keyword.isBlank()) {
-            return List.of();
-        }
-
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         CriteriaBuilder builder = session.getCriteriaBuilder();
 
@@ -123,7 +113,7 @@ public class CityRepository extends AbstractEntityRepository<City> {
     // Find cities ordered by English name
     public List<City> findAllOrderByNameEn() {
 
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         CriteriaBuilder builder = session.getCriteriaBuilder();
 
@@ -140,7 +130,7 @@ public class CityRepository extends AbstractEntityRepository<City> {
     // Count all cities
     public Long count() {
 
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         CriteriaBuilder builder = session.getCriteriaBuilder();
 
@@ -156,7 +146,7 @@ public class CityRepository extends AbstractEntityRepository<City> {
     // Delete city by English name
     public int deleteByNameEn(String nameEn) {
 
-        Session session = HibernateConnectionManager.getCurrentSession();
+        Session session = getCurrentSession();
 
         CriteriaBuilder builder = session.getCriteriaBuilder();
 

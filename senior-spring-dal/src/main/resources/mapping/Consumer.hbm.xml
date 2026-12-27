@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="net.senior.spring.dal.entity.Consumer" table="consumer">
+        <id name="id" column="id" type="integer">
+            <generator class="identity"/>
+        </id>
+        <property name="email" type="string">
+            <column name="email" length="100" not-null="false" unique-key="uk_consumer_0"/>
+        </property>
+        <property name="password" type="string">
+            <column name="password" length="255" not-null="false"/>
+        </property>
+        <property name="fullname" type="string">
+            <column name="fullname" length="100" not-null="false"/>
+        </property>
+        <property name="phone" type="string">
+            <column name="phone" length="45" not-null="false" unique-key="uk_consumer_1"/>
+        </property>
+        <property name="gender" type="string">
+            <column name="gender" length="45" not-null="true"/>
+        </property>
+        <set name="addresses" inverse="true" lazy="true">
+            <key column="consumer_id"/>
+            <one-to-many class="net.senior.spring.dal.entity.ConsumerAddress"/>
+        </set>
+        <set name="orders" inverse="true" lazy="true">
+            <key column="consumer_id"/>
+            <one-to-many class="net.senior.spring.dal.entity.Order"/>
+        </set>
+    </class>
+</hibernate-mapping>
