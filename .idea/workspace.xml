@@ -5,7 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d383f7fb-8924-4dfb-ab66-390f495d1c3b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-mvc/src/main/webapp/WEB-INF/mvc-servlet.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-mvc/src/main/webapp/WEB-INF/views/error.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-mvc/src/main/webapp/WEB-INF/views/home.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/senior-spring-mvc/src/main/webapp/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-mvc/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-mvc/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/senior-spring-mvc/src/main/webapp/WEB-INF/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/senior-spring-mvc/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -92,11 +101,11 @@
       <recent name="C:\Users\raytheon\Desktop\senior-steps\senior-spring-dal\src\main\java\net\senior\spring\dal" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\raytheon\Desktop\senior-steps\senior-spring-mvc\src\main\webapp\WEB-INF\views" />
+      <recent name="C:\Users\raytheon\Desktop\senior-steps\senior-spring-mvc\src\main\webapp\WEB-INF" />
       <recent name="C:\Users\raytheon\Desktop\senior-steps\senior-spring-bl\src\main\java\net\senior\spring\bl" />
       <recent name="C:\Users\raytheon\Desktop\senior-steps\senior-spring-bl\src\main\java\net\senior\spring\bl\transformer" />
       <recent name="C:\Users\raytheon\Desktop\senior-steps\senior-spring-bl\src\main\java\net\senior\spring\bl\security" />
-      <recent name="C:\Users\raytheon\Desktop\senior-steps\senior-spring-bl\src\main\java\net\senior\spring\bl\manager\providerUser" />
-      <recent name="C:\Users\raytheon\Desktop\senior-steps\senior-spring-bl\src\main\java\net\senior\spring\bl\manager\order" />
     </key>
   </component>
   <component name="RunManager" selected="Application.net.senior.spring.bl.App">
