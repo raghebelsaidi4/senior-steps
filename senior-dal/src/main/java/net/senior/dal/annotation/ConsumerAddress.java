@@ -42,11 +42,11 @@ public class ConsumerAddress {
     private String label;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "city_id", nullable = true)
+    @JoinColumn(name = "city_id", nullable = false)
     private City city;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "consumer_id", nullable = true)
+    @JoinColumn(name = "consumer_id", nullable = false)
     private Consumer consumer;
 
     @OneToMany(mappedBy = "consumerAddress", fetch = FetchType.LAZY)
