@@ -9,6 +9,7 @@
         <option value="$PROJECT_DIR$/senior-bll/pom.xml" />
         <option value="$PROJECT_DIR$/senior-common/pom.xml" />
         <option value="$PROJECT_DIR$/senior-web-app/pom.xml" />
+        <option value="$PROJECT_DIR$/senior-restful-api/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">
